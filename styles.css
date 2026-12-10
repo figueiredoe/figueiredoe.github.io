@@ -380,13 +380,13 @@ h3 {
   display: inline-flex;
   align-items: center;
   color: var(--primary);
-  margin-right: 0.35rem;
+  margin-right: 0.2rem;
   vertical-align: -0.15em;
 }
 
 .publication-type-icon svg {
-  width: 0.95rem;
-  height: 0.95rem;
+  width: 0.65rem;
+  height: 0.65rem;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.7;

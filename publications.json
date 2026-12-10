@@ -1,0 +1,1887 @@
+[
+  {
+    "year": 2026,
+    "category": "journal-papers",
+    "authors": "Rodrigo Moreira, Eduardo Fernandes, Eduardo Figueiredo, and Filipe Fernandes.",
+    "title": "Understanding the Developer and User Perspectives of Design Pattern Detection Tools",
+    "citation": ". Software Quality Journal (SQJ), 2026.",
+    "italicVenue": "Software Quality Journal (SQJ)"
+  },
+  {
+    "year": 2026,
+    "category": "journal-papers",
+    "authors": "Daniel Cruz, Amanda Santana, and Eduardo Figueiredo.",
+    "title": "Evaluating a Continuous Feedback Strategy to Enhance Machine Learning Code Smell Detection",
+    "citation": ". Science of Computer Programming (SCP), 2026.",
+    "italicVenue": "Science of Computer Programming (SCP)"
+  },
+  {
+    "year": 2026,
+    "category": "journal-papers",
+    "authors": "Ivandeclei Costa, Mateus Dutra, Khalid Usman, and Eduardo Figueiredo.",
+    "title": "Exploring the Relationship Between SOLID Principles and Code Smells: The Software Developer Perspective",
+    "citation": ". Journal of Software Engineering Research and Development (JSERD), 2026.",
+    "italicVenue": "Journal of Software Engineering Research and Development (JSERD)"
+  },
+  {
+    "year": 2026,
+    "category": "journal-papers",
+    "authors": "Saymon Souza, Felipe Ribeiro, Eduardo Fernandes, and Eduardo Figueiredo.",
+    "title": "A Systematic Literature Review of Code Smell Detection Tools for JavaScript Systems",
+    "citation": ". SBC Computing Reviews, 2026.",
+    "italicVenue": "SBC Computing Reviews"
+  },
+  {
+    "year": 2026,
+    "category": "journal-papers",
+    "authors": "Kattiana Constantino, Pedro Garcia, Filipe Fernandes, and Eduardo Figueiredo.",
+    "title": "The Post-Pandemic Recovery in a Software Engineering Course: A Quantitative and Qualitative Analysis",
+    "citation": ". Communications in Computer and Information Science (CCIS), 2026.",
+    "italicVenue": "Communications in Computer and Information Science (CCIS)"
+  },
+  {
+    "year": 2026,
+    "category": "conference-papers",
+    "authors": "Larisse Amorim, Caique Fortunato, Gustavo Vale, and Eduardo Figueiredo.",
+    "title": "High Agreement, Shallow Reasoning: A Mixed-Method Study of LLMs in Refactoring Reviews",
+    "citation": ". In proceedings of the 22nd International Conference on Predictive Models and Data Analytics in Software Engineering (PROMISE), Montreal, 2026."
+  },
+  {
+    "year": 2026,
+    "category": "conference-papers",
+    "authors": "Igor Oliveira, Alexandre Andrade, Saymon Souza, Eduardo Figueiredo, and Juliana Pereira.",
+    "title": "A Multi-Approach Evaluation of Python Code Smell Detection Using Heuristics, Learning Models, and Language Models",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Sao Paulo, 2026."
+  },
+  {
+    "year": 2026,
+    "category": "conference-papers",
+    "authors": "Joao Luiz Cerqueira, Mateus Dutra, Eduardo Figueiredo, and Gustavo Vale.",
+    "title": "How Reliable Are LLM Evaluations of Microservice Architecture Diagrams",
+    "citation": "? In proceedings of the 20th Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS), Sao Paulo, 2026. Best paper."
+  },
+  {
+    "year": 2026,
+    "category": "conference-papers",
+    "authors": "Mateus Dutra, Joao Luiz Cerqueira, Diego Silva, Gustavo Vale, and Eduardo Figueiredo.",
+    "title": "An Empirical Evaluation of Large Language Models for Microservices Bad Smell Detection",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Quality (SBQS), Maringa, 2026."
+  },
+  {
+    "year": 2026,
+    "category": "conference-papers",
+    "authors": "Pedro Garcia, Eduardo Figueiredo, Filipe Fernandes, Kattiana Constantino, and Filipe Cogo.",
+    "title": "A Large Language Model as a Support Tool for User Story Creation with Use Cases: An Empirical Study",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Education Track, Sao Paulo, 2026."
+  },
+  {
+    "year": 2026,
+    "category": "workshop-papers",
+    "authors": "Igor Pereira, Tiago Carneiro, and Eduardo Figueiredo.",
+    "title": "When Code Meets Things: The FLOSS Side of IoT Systems",
+    "citation": ". In proceedings of the 8th International Workshop on Software Engineering Research and Practices for the IoT (SERP4IoT), co-allocated with ICSE, Rio de Janeiro, 2026."
+  },
+  {
+    "year": 2026,
+    "category": "workshop-papers",
+    "authors": "Igor Pereira, Tiago Carneiro, and Eduardo Figueiredo.",
+    "title": "When Pipelines Meet Things: Understanding CI/CD Practices in FLOSS IoT Projects through GitHub Actions",
+    "citation": ". In proceedings of the 14th Workshop on Software Visualization, Maintenance and Evolution (VEM), co-allocated with CBSoft, Sao Paulo, 2026."
+  },
+  {
+    "year": 2026,
+    "category": "workshop-papers",
+    "authors": "Filipe Fernandes, Claudia Werner, and Eduardo Figueiredo.",
+    "title": "A Systematic Mapping Study of Quantum Software Engineering Maturity to Guide a Brazilian Research Agenda",
+    "citation": ". In proceedings of the 1st Brazilian Workshop on Quantum Software Engineering (WQSE), co-allocated with CBSoft, Sao Paulo, 2026."
+  },
+  {
+    "year": 2025,
+    "category": "journal-papers",
+    "authors": "Igor Pereira, Tiago Carneiro, and Eduardo Figueiredo.",
+    "title": "Manipulating a CI/CD Pipeline in an IoT Embedded Project: A Quasi-Experiment",
+    "citation": ". Journal of Software: Evolution and Process (JSEP), 2025.",
+    "italicVenue": "Journal of Software: Evolution and Process (JSEP)"
+  },
+  {
+    "year": 2025,
+    "category": "journal-papers",
+    "authors": "Mateus Dutra, Denis Pinheiro, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "From Detection to Refactoring of Microservice Bad Smells: A Systematic Literature Review",
+    "citation": ". Journal of Software Engineering Research and Development (JSERD), 2025.",
+    "italicVenue": "Journal of Software Engineering Research and Development (JSERD)"
+  },
+  {
+    "year": 2025,
+    "category": "conference-papers",
+    "authors": "Henrique Nunes, Eduardo Figueiredo, Larissa Soares, Sarah Nadi, Fischer Ferreira, and Geanderson Santos.",
+    "title": "Evaluating the Effectiveness of LLMs in Fixing Maintainability Issues in Real-World Projects",
+    "citation": ". In proceedings of the 32nd IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Montreal, 2025."
+  },
+  {
+    "year": 2025,
+    "category": "conference-papers",
+    "authors": "Jefferson Lopes, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "Aged to Perfection? Analyzing the Impact of Years of Experience on Code Quality",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Recife, 2025."
+  },
+  {
+    "year": 2025,
+    "category": "conference-papers",
+    "authors": "Kattiana Constantino, Pedro Garcia, and Eduardo Figueiredo.",
+    "title": "A Long-Term Study of the Pandemic Impact on Education: A Software Engineering Case",
+    "citation": ". In proceedings of the 17th International Conference on Computer Supported Education (CSEDU), Porto, 2025."
+  },
+  {
+    "year": 2025,
+    "category": "conference-papers",
+    "authors": "Joanne Carneiro, Jessica Ribas, Amanda Damasceno, Eduardo Figueiredo, and Juliana Alves Pereira.",
+    "title": "ImprovMLCQ: A Feature-Enriched Dataset for Advancing Code Smell Detection",
+    "citation": ". In proceedings of the 19th Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS), Recife, 2025."
+  },
+  {
+    "year": 2025,
+    "category": "conference-papers",
+    "authors": "Henrique Nunes, Tushar Sharma, and Eduardo Figueiredo.",
+    "title": "MaRV: A Manually Validated Refactoring Dataset",
+    "citation": ". In proceedings of the 2nd ACM International Conference on AI Foundation Models and Software Engineering (FORGE), Data and Benchmarking Track, Ottawa, 2025."
+  },
+  {
+    "year": 2025,
+    "category": "conference-papers",
+    "authors": "Gabriel Amaral, Henrique Nunes, Eduardo Figueiredo, Carla Bezerra, and Larissa Rocha.",
+    "title": "Improving JavaScript Test Quality with Large Language Models: Lessons from Test Smell Refactoring",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Insightful Ideas and Emerging Results Track, Recife, 2025."
+  },
+  {
+    "year": 2025,
+    "category": "workshop-papers",
+    "authors": "Larisse Amorim, Ivandeclei Costa, Leticia Alves, and Eduardo Figueiredo.",
+    "title": "Bad Smell Detection using Google Gemini",
+    "citation": ". In proceedings of the 8th IEEE International Workshop on Advances in Artificial Intelligence and Machine Learning (AIML), co-allocated with COMPSAC, Toronto, 2025."
+  },
+  {
+    "year": 2025,
+    "category": "workshop-papers",
+    "authors": "Gustavo Vale and Eduardo Figueiredo.",
+    "title": "Evaluating the Quality of Artificial Intelligence Generated Code in Fixing Technical Debt and Merge Conflicts",
+    "citation": ". In proceedings of the 5th Latin American School in Software Engineering (LATAM), co-allocated with CBSoft, Recife, 2025."
+  },
+  {
+    "year": 2025,
+    "category": "portuguese",
+    "authors": "Yasmin Rosa, Pedro Garcia, Kattiana Constantino, and Eduardo Figueiredo.",
+    "title": "Reflexões sobre o Uso de LLM no Ensino de Programação",
+    "citation": ". In proceedings of the Brazilian Symposium on Computing Education (EduComp), Juiz de Fora, 2025."
+  },
+  {
+    "year": 2024,
+    "category": "journal-papers",
+    "authors": "Geanderson Santos, Igor Muzetti, and Eduardo Figueiredo.",
+    "title": "Two Sides of the Same Coin: A Study on Developers' Perception of Defects",
+    "citation": ". Journal of Software: Evolution and Process (JSEP), 2024.",
+    "italicVenue": "Journal of Software: Evolution and Process (JSEP)"
+  },
+  {
+    "year": 2024,
+    "category": "journal-papers",
+    "authors": "Amanda Santana, Eduardo Figueiredo, Juliana Pereira, and Alessandro Garcia.",
+    "title": "An Exploratory Evaluation of Code Smell Agglomerations",
+    "citation": ". Software Quality Journal (SQJ), 2024.",
+    "italicVenue": "Software Quality Journal (SQJ)"
+  },
+  {
+    "year": 2024,
+    "category": "journal-papers",
+    "authors": "Johnatan Oliveira, Mauricio Souza, and Eduardo Figueiredo.",
+    "title": "Evaluating a Method to Select Software Developers from Source Code Analysis",
+    "citation": ". International Journal of Software Engineering and Knowledge Engineering (IJSEKE), 2024.",
+    "italicVenue": "International Journal of Software Engineering and Knowledge Engineering (IJSEKE)"
+  },
+  {
+    "year": 2024,
+    "category": "journal-papers",
+    "authors": "Kattiana Constantino, Raquel Prates, and Eduardo Figueiredo.",
+    "title": "An User Evaluation of a Collaborator Recommender based on Co-Changed Files",
+    "citation": ". Journal on Interactive Systems (JIS), 2024.",
+    "italicVenue": "Journal on Interactive Systems (JIS)"
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Amanda Santana, Eduardo Figueiredo, and Juliana Pereira.",
+    "title": "Unraveling the Impact of Code Smell Agglomerations on Code Stability",
+    "citation": ". In proceedings of the 40th IEEE International Conference on Software Maintenance and Evolution (ICSME), Flagstaff, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Henrique Nunes, Amanda Santana, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "Tuning Code Smell Prediction Models: A Replication Study",
+    "citation": ". In proceedings of the 32nd International Conference on Program Comprehension (ICPC), Replications and Negative Results (RENE) Track, Lisbon, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Geanderson Santos, Igor Muzetti, and Eduardo Figueiredo.",
+    "title": "Two Sides of the Same Coin: A Study on Developers' Perception of Defects",
+    "citation": ". In proceedings of the 40th IEEE International Conference on Software Maintenance and Evolution (ICSME), Journal First Track, Flagstaff, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Euler Marinho, Fischer Ferreira, Eduardo Fernandes, Joao Paulo Diniz, and Eduardo Figueiredo.",
+    "title": "Resource Interaction Failures in Mobile Applications: A Challenge for Software Product Line Testing Community",
+    "citation": ". In proceedings of the 28th International Systems and Software Product Line Conference (SPLC), Challenge Track, Luxembourg, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Euler Marinho, Izaias Pessoa Neto, Fischer Ferreira, Joao Paulo Diniz, and Eduardo Figueiredo.",
+    "title": "RIFDiscoverer: A Tool for Finding Resource Interaction Failures",
+    "citation": ". In proceedings of the 28th International Systems and Software Product Line Conference (SPLC), Demonstrations and Tools Track, Luxembourg, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Felipe Ribeiro, Eduardo Fernandes, and Eduardo Figueiredo.",
+    "title": "A Preliminary Interview Study on Developers' Perceptions of Code Smell Detection in Industry",
+    "citation": ". In proceedings of the 17th International Conference on the Quality of Information and Communications Technology (QUATIC), Pisa, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Jefferson Lopes, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "Evaluating the Impact of Developer Experience on Code Quality: A Systematic Literature Review",
+    "citation": ". In proceedings of the Ibero-American Conference on Software Engineering (CIbSE), Curitiba, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Daniel Cruz, Amanda Santana, and Eduardo Figueiredo.",
+    "title": "An Exploratory Evaluation of Continuous Feedback to Enhance Machine Learning Code Smell Detection",
+    "citation": ". In proceedings of the Ibero-American Conference on Software Engineering (CIbSE), Curitiba, 2024. Best paper."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Jose Ferreira, Eduardo Figueiredo, and Johnatan Oliveira.",
+    "title": "Unveiling Experts in Data Science: A Mining Software Repository Perspective",
+    "citation": ". In proceedings of the International Conference on Software Engineering and Knowledge Engineering (SEKE), Short Paper, San Francisco, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Pedro Garcia, Jose Ferreira, Matheus Goncalves, Tiago Carneiro, Eduardo Figueiredo, and Igor Pereira.",
+    "title": "Current DevOps Teaching Techniques: A Systematic Literature Review",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Education Track, Curitiba, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "conference-papers",
+    "authors": "Klayver Carmo, Fischer Ferreira, and Eduardo Figueiredo.",
+    "title": "Performance Evaluation of Back-End Frameworks: A Comparative Study",
+    "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Juiz de Fora, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "workshop-papers",
+    "authors": "Johnatan Oliveira and Eduardo Figueiredo.",
+    "title": "How to Identify Programming Skills from Source Code",
+    "citation": "? In proceedings of the 4th LATAM School in Software Engineering (SE School), co-allocated with CBSoft, Curitiba, 2024."
+  },
+  {
+    "year": 2024,
+    "category": "portuguese",
+    "authors": "Kattiana Constantino, Raquel Prates, and Eduardo Figueiredo.",
+    "title": "Interação Humano-Dados no Contexto de Recomendação para Desenvolvedores de Projetos de Software Open-Source do GitHub",
+    "citation": ". In proceedings of the Brazilian Symposium on Human-Computer Interaction (IHC), WIDE workshop, Brasilia, 2024."
+  },
+  {
+    "year": 2023,
+    "category": "journal-papers",
+    "authors": "Kattiana Constantino, Fabiano Belem, and Eduardo Figueiredo.",
+    "title": "Dual Analysis for Helping Developers to Find Collaborators Based on Co-Changed Files: An Empirical Study",
+    "citation": ". Software: Practice and Experience (SPE), 2023.",
+    "italicVenue": "Software: Practice and Experience (SPE)"
+  },
+  {
+    "year": 2023,
+    "category": "journal-papers",
+    "authors": "Euler Marinho, Fischer Ferreira, Joao Paulo Diniz, and Eduardo Figueiredo.",
+    "title": "Evaluating Testing Strategies for Resource related Failures in Mobile Applications",
+    "citation": ". Software Quality Journal (SQJ), 2023.",
+    "italicVenue": "Software Quality Journal (SQJ)"
+  },
+  {
+    "year": 2023,
+    "category": "journal-papers",
+    "authors": "Thiago Nicolini, Andre Hora, and Eduardo Figueiredo.",
+    "title": "On the Usage of New JavaScript Features through Transpilers: The Babel Case",
+    "citation": ". IEEE Software, 2023.",
+    "italicVenue": "IEEE Software"
+  },
+  {
+    "year": 2023,
+    "category": "conference-papers",
+    "authors": "Geanderson Santos, Amanda Santana, Gustavo Vale, and Eduardo Figueiredo.",
+    "title": "Yet Another Model! A Study on Model's Similarities for Defect and Code Smells",
+    "citation": ". In proceedings of the 26th International Conference on Fundamental Approaches to Software Engineering (FASE), LNCS, vol. 13991, Paris, 2023."
+  },
+  {
+    "year": 2023,
+    "category": "conference-papers",
+    "authors": "Joao Paulo Diniz, Fischer Ferreira, Fabiano Ferrari, and Eduardo Figueiredo.",
+    "title": "Do Mutations of Strongly Subsuming Second-Order Mutants Really Mask Each Other",
+    "citation": "? In proceedings of the 34th IEEE International Symposium on Software Reliability Engineering (ISSRE), Florence, 2023."
+  },
+  {
+    "year": 2023,
+    "category": "conference-papers",
+    "authors": "Gustavo Vale, Eduardo Fernandes, Eduardo Figueiredo, and Sven Apel.",
+    "title": "Behind Developer Contributions on Conflicting Merge Scenarios",
+    "citation": ". In proceedings of the 23rd IEEE International Working Conference on Source Code Analysis and Manipulation (SCAM), Bogota, 2023."
+  },
+  {
+    "year": 2023,
+    "category": "conference-papers",
+    "authors": "Euler Marinho, Fischer Ferreira, Joao Paulo Diniz, and Eduardo Figueiredo.",
+    "title": "Applying Spectrum-Based Fault Localization to Android Applications",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Campo Grande, 2023."
+  },
+  {
+    "year": 2023,
+    "category": "conference-papers",
+    "authors": "Kattiana Constantino, Raquel Prates, and Eduardo Figueiredo.",
+    "title": "Recommending Collaborators Based on Co-Changed Files: A Controlled Experiment",
+    "citation": ". In proceedings of the Brazilian Symposium on Collaborative Systems (SBSC), pp. 154-168, Rio de Janeiro, 2023."
+  },
+  {
+    "year": 2023,
+    "category": "workshop-papers",
+    "authors": "Kattiana Constantino and Eduardo Figueiredo.",
+    "title": "Finding Collaborations based on Co-Changed Files",
+    "citation": ". In proceedings of the Master and PhD Contest on Collaborative Systems (CTDSC), co-allocated with SBSC, Rio de Janeiro, 2023."
+  },
+  {
+    "year": 2022,
+    "category": "journal-papers",
+    "authors": "Rodrigo Moreira, Wesley Assuncao, Jabier Martinez, and Eduardo Figueiredo.",
+    "title": "Open-Source Software Product Line Extraction Processes: the ArgoUML-SPL and Phaser Cases",
+    "citation": ". Empirical Software Engineering (EMSE), vol. 27, issue 4, 2022.",
+    "italicVenue": "Empirical Software Engineering (EMSE)"
+  },
+  {
+    "year": 2022,
+    "category": "journal-papers",
+    "authors": "Romulo Nascimento, Eduardo Figueiredo, and Andre Hora.",
+    "title": "JavaScript API Deprecation Landscape: A Survey and Mining Study",
+    "citation": ". IEEE Software, vol. 39, issue 3, 2022.",
+    "italicVenue": "IEEE Software"
+  },
+  {
+    "year": 2022,
+    "category": "conference-papers",
+    "authors": "Romulo Nascimento, Eduardo Figueiredo, and Andre Hora.",
+    "title": "Exploring API Deprecation Evolution in JavaScript",
+    "citation": ". In proceedings of the IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Honolulu, Hawaii, 2022."
+  },
+  {
+    "year": 2022,
+    "category": "conference-papers",
+    "authors": "Rodrigo Moreira, Eduardo Fernandes, and Eduardo Figueiredo.",
+    "title": "Review-Based Comparison of Design Pattern Detection Tools",
+    "citation": ". In proceedings of the 29th Conference on Pattern Languages of Programs (PLoP), Virtual Event, 2022."
+  },
+  {
+    "year": 2022,
+    "category": "conference-papers",
+    "authors": "Kattiana Constantino and Eduardo Figueiredo.",
+    "title": "CoopFinder: Finding Collaborators Based on Co-Changed Files",
+    "citation": ". In proceedings of the IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC), Poster and Showpiece Track, Rome, Italy, 2022."
+  },
+  {
+    "year": 2022,
+    "category": "conference-papers",
+    "authors": "Denis Pinheiro, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "Microservice Smells and Automated Detection Tools: A Systematic Literature Review",
+    "citation": ". In proceedings of the International Conference on Microservices (Microservices), Paris, France, 2022."
+  },
+  {
+    "year": 2022,
+    "category": "conference-papers",
+    "authors": "Geanderson Santos, Adriano Veloso, and Eduardo Figueiredo.",
+    "title": "The Subtle Art of Digging for Defects: Analyzing Features for Defect Prediction in Java Projects",
+    "citation": ". In proceedings of the International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE), Online, 2022."
+  },
+  {
+    "year": 2022,
+    "category": "conference-papers",
+    "authors": "Johnatan Oliveira, Matheus Flauzino, Mauricio Souza, Rafael Durelli, and Eduardo Figueiredo.",
+    "title": "Can Source Code Analysis Indicate Programming Skills? A Survey with Developers",
+    "citation": ". In proceedings of the 15th International Conference on the Quality of Information and Communications Technology (QUATIC), Talavera de la Reina, Spain, 2022. Best paper."
+  },
+  {
+    "year": 2022,
+    "category": "conference-papers",
+    "authors": "Geanderson Santos, Adriano Veloso, and Eduardo Figueiredo.",
+    "title": "Understanding Thresholds of Software Features for Defect Prediction",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Insightful Ideas and Emerging Results Track, Uberlandia, 2022."
+  },
+  {
+    "year": 2022,
+    "category": "conference-papers",
+    "authors": "Jefferson Lopes, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "EXTRACTPRO: A Data Mining Tool for Developer Profile Generation based on Source Code Analysis",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Tools Track, Uberlandia, 2022."
+  },
+  {
+    "year": 2022,
+    "category": "portuguese",
+    "authors": "Henrique Nunes, Lucas Vegi, Victor Cruz, and Eduardo Figueiredo.",
+    "title": "Democracia em Xeque: Um Estudo Comparativo sobre Detecção de Code Smells",
+    "citation": ". In proceedings of the 10th Workshop on Software Visualization, Evolution and Maintenance (VEM), Uberlandia, 2022."
+  },
+  {
+    "year": 2021,
+    "category": "journal-papers",
+    "authors": "Gustavo Vale, Claus Hunsen, Eduardo Figueiredo, and Sven Apel.",
+    "title": "Challenges of Resolving Merge Conflicts: A Mining and Survey Study",
+    "citation": ". IEEE Transactions on Software Engineering (TSE), 2021.",
+    "italicVenue": "IEEE Transactions on Software Engineering (TSE)"
+  },
+  {
+    "year": 2021,
+    "category": "journal-papers",
+    "authors": "Fischer Ferreira, Gustavo Vale, Joao Paulo Diniz, and Eduardo Figueiredo.",
+    "title": "Evaluating T-wise Testing Strategies in a Community-wide Dataset of Configurable Software Systems",
+    "citation": ". Journal of Systems and Software (JSS), vol. 179, 2021.",
+    "italicVenue": "Journal of Systems and Software (JSS)"
+  },
+  {
+    "year": 2021,
+    "category": "journal-papers",
+    "authors": "Kattiana Constantino, Mauricio Souza, Shurui Zhou, Eduardo Figueiredo, and Christian Kastner.",
+    "title": "Perceptions of Open-Source Software Developers on Collaborations: An Interview and Survey Study",
+    "citation": ". Journal of Software: Evolution and Process (JSEP), vol. 35, issue 5, 2021.",
+    "italicVenue": "Journal of Software: Evolution and Process (JSEP)"
+  },
+  {
+    "year": 2021,
+    "category": "journal-papers",
+    "authors": "Johnatan Oliveira, Markos Viggiato, Denis Pinheiro, and Eduardo Figueiredo.",
+    "title": "Mining Experts from Source Code Analysis: An Empirical Evaluation",
+    "citation": ". Journal of Software Engineering Research and Development (JSERD), 2021.",
+    "italicVenue": "Journal of Software Engineering Research and Development (JSERD)"
+  },
+  {
+    "year": 2021,
+    "category": "conference-papers",
+    "authors": "Joao Paulo Diniz, Chu-Pan Wong, Christian Kastner, and Eduardo Figueiredo.",
+    "title": "Dissecting Strongly Subsuming Second-Order Mutants",
+    "citation": ". In proceedings of the International Conference on Software Testing, Verification and Validation (ICST), Porto de Galinhas, Brazil, 2021."
+  },
+  {
+    "year": 2021,
+    "category": "conference-papers",
+    "authors": "Amanda Santana, Daniel Cruz, and Eduardo Figueiredo.",
+    "title": "An Exploratory Study on the Identification and Evaluation of Bad Smell Agglomerations",
+    "citation": ". In proceedings of the 36th Symposium on Applied Computing (ACM SAC), Gwangju, South Korea, 2021. Best paper."
+  },
+  {
+    "year": 2021,
+    "category": "conference-papers",
+    "authors": "Igor Pereira, Eduardo Figueiredo, and Tiago Carneiro.",
+    "title": "A Systematic Review on the Use of DevOps in Internet of Things Software Systems",
+    "citation": ". In proceedings of the 36th Symposium on Applied Computing (ACM SAC), Gwangju, South Korea, 2021."
+  },
+  {
+    "year": 2021,
+    "category": "conference-papers",
+    "authors": "Euler Marinho, Joao Paulo Diniz, Fischer Ferreira, and Eduardo Figueiredo.",
+    "title": "Evaluating Sensor Interaction Failures in Mobile Applications",
+    "citation": ". In proceedings of the International Conference on the Quality of Information and Communications Technology (QUATIC), Faro, Portugal, 2021."
+  },
+  {
+    "year": 2021,
+    "category": "conference-papers",
+    "authors": "Fischer Ferreira, Joao Paulo Diniz, Gustavo Vale, and Eduardo Figueiredo.",
+    "title": "On the Challenges for Creating a Test Suite for Configurable Software Systems",
+    "citation": ". In proceedings of the 24th Iberoamerican Conference on Software Engineering (CIbSE), Software Engineering Track, San Jose, Costa Rica, 2021."
+  },
+  {
+    "year": 2021,
+    "category": "conference-papers",
+    "authors": "Igor Pereira, Tiago Carneiro, and Eduardo Figueiredo.",
+    "title": "Main Differences with DevOps on IoT Systems",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Joinville, 2021."
+  },
+  {
+    "year": 2021,
+    "category": "conference-papers",
+    "authors": "Igor Pereira, Tiago Carneiro, and Eduardo Figueiredo.",
+    "title": "Investigating Continuous Delivery on IoT Systems",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Quality (SBQS), Vitoria, 2021."
+  },
+  {
+    "year": 2021,
+    "category": "workshop-papers",
+    "authors": "Igor Pereira, Tiago Carneiro, and Eduardo Figueiredo.",
+    "title": "Understanding the context of IoT software systems in DevOps",
+    "citation": ". In proceedings of the 3rd International Workshop on Software Engineering Research & Practices for the Internet of Things (SERP4IoT), co-allocated with ICSE, Madrid, Spain, 2021."
+  },
+  {
+    "year": 2021,
+    "category": "workshop-papers",
+    "authors": "Denis Pinheiro and Eduardo Figueiredo.",
+    "title": "Microservices Bad Smells and Automated Detection Tools",
+    "citation": ". In proceedings of the Master and PhD Workshop on Software Quality (WTDQS), co-allocated with SBQS, Vitoria, 2021."
+  },
+  {
+    "year": 2020,
+    "category": "journal-papers",
+    "authors": "Geanderson Esteves, Eduardo Figueiredo, Adriano Veloso, Markos Viggiato, and Nivio Ziviani.",
+    "title": "Understanding Machine Learning Software Defect Predictions",
+    "citation": ". Automated Software Engineering - An International Journal (ASEJ), 2020.",
+    "italicVenue": "Automated Software Engineering - An International Journal (ASEJ)"
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Chu-Pan Wong, Jens Meinicke, Leo Chen, Joao Paulo Diniz, Christian Kastner, and Eduardo Figueiredo.",
+    "title": "Efficiently Finding Higher-Order Mutants",
+    "citation": ". In proceedings of the Symposium on the Foundations of Software Engineering (FSE), Sacramento, USA, 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Kattiana Constantino, Shurui Zhou, Mauricio Souza, Eduardo Figueiredo, and Christian Kastner.",
+    "title": "Understanding Collaborative Software Development: An Interview Study",
+    "citation": ". In proceedings of the 15th International Conference on Global Software Engineering (ICGSE), Seoul, South Korea, 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Geanderson dos Santos and Eduardo Figueiredo.",
+    "title": "The Failure of One, the Fall of Many: An Exploratory Study of Software Features for Defect Prediction",
+    "citation": ". In proceedings of the 20th International Working Conference on Source Code Analysis and Manipulation (SCAM), Adelaide, Australia, 27-28 September 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Fischer Ferreira, Gustavo Vale, Eduardo Figueiredo, and Joao Paulo Diniz.",
+    "title": "On the Proposal and Evaluation of a Test-enriched Dataset for Configurable Software Systems",
+    "citation": ". In proceedings of the 13th International Working Conference on Variability Modelling of Software-Intensive Systems (VAMOS), Magdeburg, Germany, 5-7 February 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Daniel Cruz, Eduardo Figueiredo, and Amanda Santana.",
+    "title": "Detecting Bad Smells with Machine Learning Algorithms: an Empirical Study",
+    "citation": ". In proceedings of the International Conference on Technical Debt (TechDebt), Seoul, South Korea, 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Romulo Nascimento, Aline Brito, Andre Hora, and Eduardo Figueiredo.",
+    "title": "JavaScript API Deprecation in the Wild: A First Assessment",
+    "citation": ". In proceedings of the 27th International Conference on Software Analysis, Evolution, and Reengineering (SANER), Early Research Achievements (ERA) Track, London, Canada, 18-21 February 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Joao Paulo Diniz, Daniel Cruz, Fabio Ferreira, Cleiton Silva, and Eduardo Figueiredo.",
+    "title": "GitHub Label Embeddings",
+    "citation": ". In proceedings of the 20th International Working Conference on Source Code Analysis and Manipulation (SCAM), New Ideas and Emerging Results (NIER) Track, Adelaide, Australia, 27-28 September 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Jabier Martinez, Daniele Wolfart, Wesley Assuncao, and Eduardo Figueiredo.",
+    "title": "Insights on Software Product Line Extraction Processes: ArgoUML to ArgoUML SPL Revisited",
+    "citation": ". In proceedings of the International Systems and Software Product Line Conference (SPLC), Short Papers Track, Montreal, Canada, October 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Fischer Ferreira, Markos Viggiato, Mauricio Souza, and Eduardo Figueiredo.",
+    "title": "Testing Configurable Software Systems: The Failure Observation Challenge",
+    "citation": ". In proceedings of the International Systems and Software Product Line Conference (SPLC), Challenge Track, Montreal, Canada, October 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Fischer Ferreira, Eduardo Fernandes, Johnatan Oliveira, Mauricio Souza, and Eduardo Figueiredo.",
+    "title": "How Difficult and Effective is Writing Assertions for Observing Bugs at Runtime",
+    "citation": "? In proceedings of the 23rd Iberoamerican Conference on Software Engineering (CIbSE), Experimental Software Engineering Track (ESELAW), Curitiba, Brazil, 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Cleiton Silva, Amanda Santana, Eduardo Figueiredo, and Mariza Bigonha.",
+    "title": "Revisiting the Bad Smell and Refactoring Relationship: A Systematic Literature Review",
+    "citation": ". In proceedings of the 23rd Iberoamerican Conference on Software Engineering (CIbSE), Experimental Software Engineering Track (ESELAW), Curitiba, Brazil, 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Geanderson Santos and Eduardo Figueiredo.",
+    "title": "Commit Classification using Natural Language Processing: Experiments over Labeled Datasets",
+    "citation": ". In proceedings of the 23rd Iberoamerican Conference on Software Engineering (CIbSE), Experimental Software Engineering Track (ESELAW), Curitiba, Brazil, 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Cleiton Tavares, Eduardo Figueiredo, and Mariza Bigonha.",
+    "title": "Analyzing the Impact of Refactoring on Bad Smells",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Natal, 19-23 October 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Geanderson Santos, Eduardo Figueiredo, Adriano Veloso, Markos Viggiato, and Nivio Ziviani.",
+    "title": "Predicting Software Defects with Explainable Machine Learning",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Quality (SBQS), Manaus, 1-4 December 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Johnatan Oliveira, Denis Pinheiro, and Eduardo Figueiredo.",
+    "title": "JExpert: A Tool for Library Expert Identification",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Tools Track, Natal, 19-23 October 2020."
+  },
+  {
+    "year": 2020,
+    "category": "conference-papers",
+    "authors": "Euler Marinho and Eduardo Figueiredo.",
+    "title": "PLATOOL: A Functional Test Generation Tool for Mobile Applications",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Tools Track, Natal, 19-23 October 2020."
+  },
+  {
+    "year": 2020,
+    "category": "workshop-papers",
+    "authors": "Fischer Ferreira and Eduardo Figueiredo.",
+    "title": "A Test Strategy for Configurable Software Systems Using Machine Learning",
+    "citation": ". In proceedings of the 23rd Iberoamerican Conference on Software Engineering (CIbSE), Doctoral Symposium, Curitiba, Brazil, 2020."
+  },
+  {
+    "year": 2020,
+    "category": "workshop-papers",
+    "authors": "Cleiton Tavares, Mariza Bigonha, and Eduardo Figueiredo.",
+    "title": "Quantifying the Effects of Refactorings on Bad Smells",
+    "citation": ". In proceedings of the Master and PhD Workshop on Software Engineering (WTDSoft), co-allocated with CBSoft, Natal, 19-23 October 2020."
+  },
+  {
+    "year": 2020,
+    "category": "workshop-papers",
+    "authors": "Romulo Nascimento, Eduardo Figueiredo, and Andre Hora.",
+    "title": "Assessing JavaScript API Deprecation",
+    "citation": ". In proceedings of the Master and PhD Workshop on Software Engineering (WTDSoft), co-allocated with CBSoft, Natal, 19-23 October 2020."
+  },
+  {
+    "year": 2019,
+    "category": "journal-papers",
+    "authors": "Gustavo Vale, Eduardo Fernandes, and Eduardo Figueiredo.",
+    "title": "On the Proposal and Evaluation of a Benchmark-based Threshold Derivation Method",
+    "citation": ". Software Quality Journal (SQJ), vol. 27, pp. 275-306, 2019.",
+    "italicVenue": "Software Quality Journal (SQJ)"
+  },
+  {
+    "year": 2019,
+    "category": "journal-papers",
+    "authors": "Adriano Santos, Mauricio Souza, Marcella Dayrell, and Eduardo Figueiredo.",
+    "title": "A Systematic Mapping Study on Game Elements and Serious Games for Learning Programming",
+    "citation": ". Communications in Computer and Information Science (CCIS), vol. 1022, 2019.",
+    "italicVenue": "Communications in Computer and Information Science (CCIS)"
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Markos Viggiatto, Johnatan Oliveira, Eduardo Figueiredo, Pooyan Jamshidi, and Christian Kastner.",
+    "title": "Understanding Similarities and Differences in Software Development Practices Across Domains",
+    "citation": ". In proceedings of the 14th ACM/IEEE International Conference on Global Software Engineering (ICGSE), Montreal, Canada, 24-26 May 2019."
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Fischer Ferreira, Joao Paulo Diniz, Cleiton Tavares, and Eduardo Figueiredo.",
+    "title": "Testing Tools for Configurable Software Systems: A Review-based Empirical Study",
+    "citation": ". In proceedings of the 13th International Workshop on Variability Modelling of Software-Intensive Systems (VAMOS), Leuven, Belgium, 6-8 February 2019."
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Daniel Cruz, Eduardo Figueiredo, and Jabier Martinez.",
+    "title": "A Literature Review and Comparison of Three Feature Location Techniques using ArgoUML-SPL",
+    "citation": ". In proceedings of the 13th International Workshop on Variability Modelling of Software-Intensive Systems (VAMOS), Leuven, Belgium, 6-8 February 2019."
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Markos Viggiatto, Johnatan Oliveira, Eduardo Figueiredo, Pooyan Jamshidi, and Christian Kastner.",
+    "title": "How Do Code Changes Evolve in Different Platforms? A Mining-based Investigation",
+    "citation": ". In proceedings of the 35th IEEE International Conference on Software Maintenance and Evolution (ICSME), Short Papers Track, Cleveland, USA, 30 September-4 October 2019."
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Allan Mori, Gustavo Vale, Elder Cirilo, and Eduardo Figueiredo.",
+    "title": "A Domain-Sensitive Threshold Derivation Method",
+    "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Aracaju, 20-24 May 2019."
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Mauricio Souza, Renata Moreira, and Eduardo Figueiredo.",
+    "title": "Students Perception on the Use of Project-Based Learning in Software Engineering Education",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Education Track, Salvador, 23-27 September 2019."
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Hoyama Santos, Vinicius Durelli, Mauricio Souza, Eduardo Figueiredo, Lucas Silva, and Rafael Durelli.",
+    "title": "CleanGame: Gamifying the Identification of Code Smells",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Education Track, Salvador, 23-27 September 2019."
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Johnatan Oliveira, Markos Viggiatto, and Eduardo Figueiredo.",
+    "title": "How Well Do You Know This Library? Mining Experts from Source Code Analysis",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Quality (SBQS), Fortaleza, 28 October-1 November 2019."
+  },
+  {
+    "year": 2019,
+    "category": "conference-papers",
+    "authors": "Danilo Favato, Daniel Ishitani, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "Linus's Law: More Eyes Fewer Flaws in Open Source Projects",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Quality (SBQS), Fortaleza, 28 October-1 November 2019."
+  },
+  {
+    "year": 2019,
+    "category": "workshop-papers",
+    "authors": "Mauricio Souza, Renata Moreira, and Eduardo Figueiredo.",
+    "title": "Playing the Project: Incorporating Gamification into PBL Approaches for Software Engineering Education",
+    "citation": ". In proceedings of the 27th Brazilian Workshop on Computing Education (WEI), Belem, 14-18 July 2019."
+  },
+  {
+    "year": 2019,
+    "category": "workshop-papers",
+    "authors": "Amanda Santana and Eduardo Figueiredo.",
+    "title": "On the Impact of Bad Smell Agglomerations on Software Quality",
+    "citation": ". In proceedings of the Master and PhD Workshop on Software Engineering (WTDSoft), co-allocated with CBSoft, Salvador, 23-27 September 2019."
+  },
+  {
+    "year": 2018,
+    "category": "journal-papers",
+    "authors": "Mauricio Souza, Lucas Veado, Renata Moreira, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "A Systematic Mapping Study on Game-related Methods for Software Engineering Education",
+    "citation": ". Information and Software Technology (IST), vol. 85, pp. 201-218, 2018.",
+    "italicVenue": "Information and Software Technology (IST)"
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Allan Mori, Gustavo Vale, Markos Viggiatto, Johnatan Oliveira, Eduardo Figueiredo, Elder Cirilo, Pooyan Jamshidi, and Christian Kastner.",
+    "title": "Evaluating Domain-Specific Metric Thresholds: An Empirical Study",
+    "citation": ". In proceedings of the 1st International Conference on Technical Debt (TechDebt), Gothenburg, Sweden, 27-28 May 2018."
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Juliana Pereira, Sandro Schulze, Eduardo Figueiredo, and Gunter Saake.",
+    "title": "N-dimensional Tensor Factorization for Self-Configuration of Software Product Lines at Runtime",
+    "citation": ". In proceedings of the 22nd Systems and Software Product Line Conference (SPLC), Gothenburg, Sweden, 10-14 September 2018."
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Jabier Martinez, Nicolas Ordonez, Xhevahire Ternava, Tewfik Ziadi, Jairo Aponte, Eduardo Figueiredo, and Marco Tulio Valente.",
+    "title": "Feature Location Benchmark with ArgoUML SPL",
+    "citation": ". In proceedings of the 22nd Systems and Software Product Line Conference (SPLC), Challenge Track, Case 2, Gothenburg, Sweden, 10-14 September 2018."
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Adriano Santos, Mauricio Souza, Marcella Dayrell, and Eduardo Figueiredo.",
+    "title": "Game Elements for Learning Programming: a Mapping Study",
+    "citation": ". In proceedings of the 10th International Conference on Computer Supported Education (CSEDU), Funchal, 15-17 March 2018."
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Johnatan Oliveira, Markos Viggiatto, Mateus Santos, Eduardo Figueiredo, and Humberto Marques-Neto.",
+    "title": "An Empirical Study on the Impact of Android Code Smells on Resource Usage",
+    "citation": ". In proceedings of the International Conference on Software Engineering and Knowledge Engineering (SEKE), San Francisco, 1-3 July 2018."
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Adriano Santos, Mauricio Souza, Marcella Dayrell, and Eduardo Figueiredo.",
+    "title": "Exploring Game Elements in Learning Programming: An Empirical Evaluation",
+    "citation": ". In proceedings of the 48th IEEE Frontiers in Education Conference (FIE), San Jose, 3-6 October 2018."
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Pedro Rodrigues, Mauricio Souza, and Eduardo Figueiredo.",
+    "title": "Games and Gamification in Software Engineering Education: A Survey with Educators",
+    "citation": ". In proceedings of the 48th IEEE Frontiers in Education Conference (FIE), San Jose, 3-6 October 2018."
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Adriano Santos, Mauricio Souza, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "Mining Software Repositories to Identify Library Experts",
+    "citation": ". In proceedings of the 12th Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS), Sao Carlos, 17-21 September 2018."
+  },
+  {
+    "year": 2018,
+    "category": "conference-papers",
+    "authors": "Allan Mori, Elder Cirilo, and Eduardo Figueiredo.",
+    "title": "TWarning: A Warning Tool for Domain-Sensitive Thresholds",
+    "citation": ". In proceedings of the Brazilian Conference on Software (CBSoft), Tools Session, Sao Carlos, 17-21 September 2018."
+  },
+  {
+    "year": 2018,
+    "category": "workshop-papers",
+    "authors": "Markos Viggiatto, Ricardo Terra, Henrique Rocha, Marco Tulio Valente, and Eduardo Figueiredo.",
+    "title": "Microservices in Practice: A Survey Study",
+    "citation": ". In proceedings of the 6th Workshop on Software Visualization, Evolution and Maintenance (VEM), co-allocated with CBSoft, Sao Carlos, 2018."
+  },
+  {
+    "year": 2018,
+    "category": "workshop-papers",
+    "authors": "Markos Viggiatto and Eduardo Figueiredo.",
+    "title": "On the Investigation of Development Practices in Software Domains",
+    "citation": ". In proceedings of the Master and PhD Workshop on Software Engineering (WTDSoft), co-allocated with CBSoft, Sao Carlos, 17-21 September 2018."
+  },
+  {
+    "year": 2018,
+    "category": "portuguese",
+    "authors": "Cleiton Tavares, Fischer Ferreira, and Eduardo Figueiredo.",
+    "title": "Um Mapeamento Sistemático da Literatura sobre Ferramentas de Refatoração de Software",
+    "citation": ". Anais do Simpósio Brasileiro de Sistemas de Informação (SBSI), Caxias do Sul, 2018."
+  },
+  {
+    "year": 2017,
+    "category": "journal-papers",
+    "authors": "Juliana Pereira, Lucas Maciel, Thiago Noronha, and Eduardo Figueiredo.",
+    "title": "Heuristic and Exact Algorithms for Product Configuration in Software Product Lines",
+    "citation": ". International Transactions in Operational Research (ITOR), vol. 24, issue 6, pp. 1285-1306, November 2017.",
+    "italicVenue": "International Transactions in Operational Research (ITOR)"
+  },
+  {
+    "year": 2017,
+    "category": "journal-papers",
+    "authors": "Juliana Pereira, Kattiana Constantino, Eduardo Figueiredo, and Gunter Saake.",
+    "title": "Quantitative and Qualitative Empirical Analysis of Three Feature Modeling Tools",
+    "citation": ". Communications in Computer and Information Science (CCIS), vol. 703, pp. 66-88, 2017.",
+    "italicVenue": "Communications in Computer and Information Science (CCIS)"
+  },
+  {
+    "year": 2017,
+    "category": "journal-papers",
+    "authors": "Thanis Paiva, Amanda Damasceno, Eduardo Figueiredo, and Claudio Sant'Anna.",
+    "title": "On the Evaluation of Code Smells and Detection Tools",
+    "citation": ". Journal of Software Engineering Research and Development (JSERD), 2017.",
+    "italicVenue": "Journal of Software Engineering Research and Development (JSERD)"
+  },
+  {
+    "year": 2017,
+    "category": "journal-papers",
+    "authors": "Johnatan Oliveira, Eduardo Fernandes, Mauricio Souza, and Eduardo Figueiredo.",
+    "title": "A Method Based on Naming Similarity to Identify Reuse Opportunities",
+    "citation": ". Brazilian Journal of Information Systems (iSys), vol. 10, no. 1, 2017.",
+    "italicVenue": "Brazilian Journal of Information Systems (iSys)"
+  },
+  {
+    "year": 2017,
+    "category": "journal-papers",
+    "authors": "Markos Viggiato, Johnatan Oliveira, Cleiton Tavares, and Eduardo Figueiredo.",
+    "title": "On the Investigation of Domain-Sensitive Bad Smells in Information Systems",
+    "citation": ". INFOCOMP, 2017.",
+    "italicVenue": "INFOCOMP"
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Eduardo Fernandes, Gustavo Vale, Leonardo Sousa, Eduardo Figueiredo, Alessandro Garcia, and Jaejoon Lee.",
+    "title": "No Code Anomaly is an Island Anomaly Agglomeration as Sign of Product Line Instabilities",
+    "citation": ". In proceedings of the 16th International Conference on Software Reuse (ICSR), pp. 48-64, Salvador, 29-31 May 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Mauricio Souza, Lucas Veado, Renata Moreira, Eduardo Figueiredo, and Heitor Xavier.",
+    "title": "Games for Learning: Bridging Game-Related Education Methods to Software Engineering Knowledge Areas",
+    "citation": ". In proceedings of the 39th International Conference on Software Engineering (ICSE), Software Engineering Education and Training track, pp. 170-179, Buenos Aires, 20-28 May 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Mauricio Souza, Kattiana Constantino, Lucas Veado, and Eduardo Figueiredo.",
+    "title": "Gamification in Software Engineering Education: An Empirical Study",
+    "citation": ". In proceedings of the 30th International Conference on Software Engineering Education and Training (CSEE&T), pp. 276-284, Savannah, US, 7-9 November 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Johnatan Oliveira, Eduardo Fernandes, Gustavo Vale, and Eduardo Figueiredo.",
+    "title": "Identification and Prioritization of Reuse Opportunities with JReuse",
+    "citation": ". In proceedings of the 16th International Conference on Software Reuse (ICSR), Tools and Demonstrations track, pp. 184-191, Salvador, 29-31 May 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Eduardo Fernandes, Luiz Paulo Ferreira, Eduardo Figueiredo, and Marco Valente.",
+    "title": "How Clear is Your Code? An Empirical Study with Programming Challenges",
+    "citation": ". In proceedings of the Ibero-American Conference on Software Engineering (CIbSE), Experimental Software Engineering Track (ESELAW), Buenos Aires, 22-23 May 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Eduardo Fernandes, Priscila Souza, Kecia Ferreira, Mariza Bigonha, and Eduardo Figueiredo.",
+    "title": "Detection Strategies for Modularity Anomalies: An Evaluation with Software Product Lines",
+    "citation": ". In proceedings of the 14th International Conference on Information Technology: New Generations (ITNG), pp. 565-570, Las Vegas, 10-12 April 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Antonio Silva, Kattiana Constantino, Glauco Carneiro, Antonio Paula, Eduardo Figueiredo, Miguel Monteiro, and Fernando Brito e Abreu.",
+    "title": "The Influence of Software Product Quality Attributes on Open Source Projects: A Characterization Study",
+    "citation": ". In proceedings of the 19th International Conference on Enterprise Information Systems (ICEIS), pp. 29-39, Porto, 26-29 April 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Antonio Silva, Glauco Carneiro, Miguel Monteiro, Fernando Brito e Abreu, Kattiana Constantino, and Eduardo Figueiredo.",
+    "title": "On the Impact of Product Quality Attributes on Open Source Project Evolution",
+    "citation": ". In proceedings of the 14th International Conference on Information Technology: New Generations (ITNG), Las Vegas, 10-12 April 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Allan Mori, Eduardo Figueiredo, and Elder Cirilo.",
+    "title": "Towards the Definition of Domain-Specific Thresholds",
+    "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Lavras, MG, 5-8 June 2017."
+  },
+  {
+    "year": 2017,
+    "category": "conference-papers",
+    "authors": "Markos Viggiatto, Johnatan Oliveira, and Eduardo Fernandes.",
+    "title": "On the Investigation of Domain-Sensitive Bad Smells in Information Systems",
+    "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Lavras, MG, 5-8 June 2017."
+  },
+  {
+    "year": 2017,
+    "category": "workshop-papers",
+    "authors": "Joao Diniz, Gustavo Vale, Felipe Gaia, and Eduardo Figueiredo.",
+    "title": "Evaluating Delta-Oriented Programming for Evolving Software Product Lines",
+    "citation": ". In proceedings of the 2nd International Workshop on Variability and Complexity in Software Design (VACE), co-allocated with ICSE, pp. 27-33, Buenos Aires, 2017."
+  },
+  {
+    "year": 2017,
+    "category": "workshop-papers",
+    "authors": "Guilherme Assis, Gustavo Vale, and Eduardo Figueiredo.",
+    "title": "Feature Oriented Programming in Groovy",
+    "citation": ". In proceedings of the 8th International Workshop on Feature-Oriented Software Development (FOSD), co-allocated with SPLASH, pp. 21-30, Vancouver, 2017."
+  },
+  {
+    "year": 2017,
+    "category": "workshop-papers",
+    "authors": "Allan Mori, Elder Cirilo, and Eduardo Figueiredo.",
+    "title": "Measuring and Comparing Quality Attributes of Software Development Communities",
+    "citation": ". In proceedings of the Master and PhD Workshop on Software Engineering (WTDSoft), co-allocated with CBSoft, Fortaleza, 2017."
+  },
+  {
+    "year": 2016,
+    "category": "journal-papers",
+    "authors": "Adriano Santos, Pericles Alves, Eduardo Figueiredo, and Fabiano Ferrari.",
+    "title": "Avoiding Code Pitfalls in Aspect-Oriented Programming",
+    "citation": ". Science of Computer Programming (SCP), vol. 119, pp. 31-50, 2016.",
+    "italicVenue": "Science of Computer Programming (SCP)"
+  },
+  {
+    "year": 2016,
+    "category": "conference-papers",
+    "authors": "Eduardo Fernandes, Johnatan Oliveira, Gustavo Vale, Thanis Paiva, and Eduardo Figueiredo.",
+    "title": "A Review-based Comparative Study of Bad Smell Detection Tools",
+    "citation": ". In proceedings of the 20th International Conference on Evaluation and Assessment in Software Engineering (EASE), Limerick, 1-3 June 2016."
+  },
+  {
+    "year": 2016,
+    "category": "conference-papers",
+    "authors": "Kattiana Constantino, Juliana Pereira, Juliana Padilha, Priscilla Vasconcelos, and Eduardo Figueiredo.",
+    "title": "An Empirical Study of Two Software Product Line Tools",
+    "citation": ". In proceedings of the International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE), Rome, 27-28 April 2016."
+  },
+  {
+    "year": 2016,
+    "category": "conference-papers",
+    "authors": "Eduardo Fernandes, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "Investigating How Features of Online Learning Support Software Process Education",
+    "citation": ". In proceedings of the 46th Frontiers in Education Conference (FIE), Erie, 12-15 October 2016."
+  },
+  {
+    "year": 2016,
+    "category": "conference-papers",
+    "authors": "Lucas Veado, Gustavo Vale, Eduardo Fernandes, and Eduardo Figueiredo.",
+    "title": "TDTool: Threshold Derivation Tool",
+    "citation": ". In proceedings of the 20th International Conference on Evaluation and Assessment in Software Engineering (EASE), Tools Session, Limerick, 1-3 June 2016."
+  },
+  {
+    "year": 2016,
+    "category": "conference-papers",
+    "authors": "Gustavo Vale, Ramon Abilio, Juliana Pereira, Eduardo Figueiredo, Paulo Afonso, and Heitor Costa.",
+    "title": "Identification and Relationship Between Notation and Tool for Feature Models with Graphic Representation",
+    "citation": ". In proceedings of the International Conference of the Chilean Computer Science Society (SCCC), Valparaiso, Chile, 2016."
+  },
+  {
+    "year": 2016,
+    "category": "conference-papers",
+    "authors": "Johnatan Oliveira, Eduardo Fernandes, Mauricio Souza, and Eduardo Figueiredo.",
+    "title": "A Method Based on Naming Similarity to Identify Reuse Opportunities",
+    "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Florianopolis, SC, 17-20 May 2016."
+  },
+  {
+    "year": 2016,
+    "category": "conference-papers",
+    "authors": "Kattiana Constantino, Eduardo Figueiredo, Glauco Carneiro, and Raquel Minardi.",
+    "title": "Multiple View Interactive Environment to Analyze Software Product Line Tools",
+    "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Florianopolis, SC, 17-20 May 2016."
+  },
+  {
+    "year": 2016,
+    "category": "conference-papers",
+    "authors": "Eduardo Fernandes, Fischer Ferreira, Joao Antonio Netto, and Eduardo Figueiredo.",
+    "title": "Information Systems Development with Pair Programming: An Academic Quasi-Experiment",
+    "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Florianopolis, SC, 17-20 May 2016."
+  },
+  {
+    "year": 2016,
+    "category": "workshop-papers",
+    "authors": "Ramon Abilio, Gustavo Vale, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "Metrics for Feature-Oriented Programming",
+    "citation": ". In proceedings of the 7th International Workshop on Emerging Trends in Software Metrics (WETSoM), co-allocated with ICSE, Austin, TX, 2016."
+  },
+  {
+    "year": 2016,
+    "category": "workshop-papers",
+    "authors": "Alexandre Paiva, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "Dolly or Shaun? A Survey to Verify Code Clones Detected using Similar Sequences of Method Calls",
+    "citation": ". In proceedings of the Workshop on Software Visualization, Evolution, and Maintenance (VEM), co-allocated with CBSoft, Maringa, PR, 19-23 September 2016."
+  },
+  {
+    "year": 2016,
+    "category": "workshop-papers",
+    "authors": "Eduardo Fernandes and Eduardo Figueiredo.",
+    "title": "Detecting Code Anomalies in Software Product Lines",
+    "citation": ". In proceedings of the Master and PhD Workshop on Software Engineering (WTDSoft), co-allocated with CBSoft, Maringa, PR, 19-23 September 2016."
+  },
+  {
+    "year": 2016,
+    "category": "workshop-papers",
+    "authors": "Johnatan Oliveira and Eduardo Figueiredo.",
+    "title": "A Recommendation System of Reuse Opportunities based on Lexical Analysis",
+    "citation": ". In proceedings of the Master and PhD Workshop on Information Systems (WTDSI), co-allocated with SBSI, Florianopolis, SC, 17-20 May 2016."
+  },
+  {
+    "year": 2016,
+    "category": "portuguese",
+    "authors": "Marina Santos, Mauricio Souza, and Eduardo Figueiredo.",
+    "title": "Padrões de Projeto em Java: Um Estudo Prático sobre a Utilização e Benefícios",
+    "citation": ". In proceedings of the Workshop sobre Aspectos Sociais, Humanos e Econômicos de Software (WASHES), co-allocated with SBQS, Maceio, 2016."
+  },
+  {
+    "year": 2016,
+    "category": "portuguese",
+    "authors": "Markos Viggiatto, Johnatan Oliveira, and Eduardo Figueiredo.",
+    "title": "Configuração de Produtos em Linha de Produtos de Software",
+    "citation": ". In proceedings of the Simpósio Mineiro de Sistemas de Informação (SMSI), Belo Horizonte, 31 August-1 September 2016."
+  },
+  {
+    "year": 2015,
+    "category": "conference-papers",
+    "authors": "Gustavo Vale, Danyllo Albuquerque, Eduardo Figueiredo, and Alessandro Garcia.",
+    "title": "Defining Metric Thresholds for Software Product Lines: A Comparative Study",
+    "citation": ". In proceedings of the 19th International Software Product Line Conference (SPLC), pp. 176-185, Nashville, US, 20-24 July 2015."
+  },
+  {
+    "year": 2015,
+    "category": "conference-papers",
+    "authors": "Juliana Pereira, Kattiana Constantino, and Eduardo Figueiredo.",
+    "title": "A Systematic Literature Review of Software Product Line Management Tools",
+    "citation": ". In proceedings of the 14th International Conference on Software Reuse (ICSR), Miami, US, 4-6 January 2015."
+  },
+  {
+    "year": 2015,
+    "category": "conference-papers",
+    "authors": "Ramon Abilio, Juliana Padilha, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "Detecting Code Smells in Software Product Lines: An Exploratory Study",
+    "citation": ". In proceedings of the 12th International Conference on Information Technology: New Generations (ITNG), Las Vegas, US, 13-15 April 2015."
+  },
+  {
+    "year": 2015,
+    "category": "conference-papers",
+    "authors": "Gustavo Vale and Eduardo Figueiredo.",
+    "title": "A Method to Derive Metric Thresholds for Software Product Lines",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Belo Horizonte, MG, 21-25 September 2015."
+  },
+  {
+    "year": 2015,
+    "category": "conference-papers",
+    "authors": "Bruno Cardoso and Eduardo Figueiredo.",
+    "title": "Co-Occurrence of Design Patterns and Bad Smells in Software Systems: An Exploratory Study",
+    "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Goiania, GO, 26-29 May 2015."
+  },
+  {
+    "year": 2015,
+    "category": "workshop-papers",
+    "authors": "Thanis Paiva, Amanda Damasceno, Juliana Padilha, Eduardo Figueiredo, and Claudio Sant'Anna.",
+    "title": "Experimental Evaluation of Code Smell Detection Tools",
+    "citation": ". In proceedings of the Workshop on Software Visualization, Evolution, and Maintenance (VEM), co-allocated with CBSoft, Belo Horizonte, Brazil, 2015."
+  },
+  {
+    "year": 2015,
+    "category": "workshop-papers",
+    "authors": "Johnatan Oliveira, Eduardo Fernandes, and Eduardo Figueiredo.",
+    "title": "Evaluation of Duplicated Code Detection Tools in Cross-Project Context",
+    "citation": ". In proceedings of the Workshop on Software Visualization, Evolution, and Maintenance (VEM), co-allocated with CBSoft, Belo Horizonte, Brazil, 2015."
+  },
+  {
+    "year": 2015,
+    "category": "workshop-papers",
+    "authors": "Adriano Santos, Marco Tulio Valente, and Eduardo Figueiredo.",
+    "title": "Do JavaScript Static Analyzers Detect Bad Coding Practices",
+    "citation": "? In proceedings of the Workshop on Software Visualization, Evolution, and Maintenance (VEM), co-allocated with CBSoft, Belo Horizonte, Brazil, 2015."
+  },
+  {
+    "year": 2015,
+    "category": "workshop-papers",
+    "authors": "Adriano Santos, Gustavo Vale, and Eduardo Figueiredo.",
+    "title": "Does Online Content Support UML Learning? An Empirical Study",
+    "citation": ". In proceedings of the Software Engineering Education Forum (FEES), co-allocated with CBSoft, Belo Horizonte, Brazil, 2015."
+  },
+  {
+    "year": 2015,
+    "category": "workshop-papers",
+    "authors": "Gustavo Vale and Eduardo Figueiredo.",
+    "title": "Detection and Description of Variability Smells",
+    "citation": ". In proceedings of the Master and PhD Workshop in Software Engineering (WTDSoft), co-allocated with CBSoft, Belo Horizonte, Brazil, 2015."
+  },
+  {
+    "year": 2015,
+    "category": "portuguese",
+    "authors": "Gustavo Vale, Hudson Borges, Eduardo Figueiredo, and Clarindo Padua.",
+    "title": "Ferramentas de Medição de Software: Um Estudo Comparativo",
+    "citation": ". In proceedings of the 12th Workshop on Experimental Software Engineering (ESELAW), Lima, Peru, 22-24 April 2015."
+  },
+  {
+    "year": 2015,
+    "category": "portuguese",
+    "authors": "Danilo Silva, Marco Tulio Valente, and Eduardo Figueiredo.",
+    "title": "Um Estudo sobre Extração de Métodos para Reutilização de Código",
+    "citation": ". In proceedings of the 12th Workshop on Experimental Software Engineering (ESELAW), Lima, Peru, 22-24 April 2015."
+  },
+  {
+    "year": 2015,
+    "category": "portuguese",
+    "authors": "Fischer Ferreira, Arndt von Staa, and Eduardo Figueiredo.",
+    "title": "Uma Análise da Eficácia de Assertivas Executáveis como Indicadoras de Falhas em Software",
+    "citation": ". In proceedings of the Workshop on Systematic and Automated Software Testing (SAST), co-allocated with CBSoft, Belo Horizonte, Brazil, 2015."
+  },
+  {
+    "year": 2014,
+    "category": "journal-papers",
+    "authors": "Nelio Cacho, Claudio Sant'Anna, Eduardo Figueiredo, Francisco Dantas, Alessandro Garcia, and Thais Batista.",
+    "title": "Blending design patterns with aspects: A quantitative study",
+    "citation": ". Journal of Systems and Software (JSS), vol. 98, pp. 117-139, 2014.",
+    "italicVenue": "Journal of Systems and Software (JSS)"
+  },
+  {
+    "year": 2014,
+    "category": "journal-papers",
+    "authors": "Felipe Gaia, Gabriel Ferreira, Eduardo Figueiredo, and Marcelo Maia.",
+    "title": "A Quantitative and Qualitative Assessment of Aspectual Feature Modules for Evolving Software Product Lines",
+    "citation": ". Science of Computer Programming (SCP), vol. 96, pp. 230-253, 2014.",
+    "italicVenue": "Science of Computer Programming (SCP)"
+  },
+  {
+    "year": 2014,
+    "category": "journal-papers",
+    "authors": "Gabriel Ferreira, Felipe Gaia, Eduardo Figueiredo, and Marcelo Maia.",
+    "title": "On the Use of Feature-Oriented Programming for Evolving Software Product Lines - A Comparative Study",
+    "citation": ". Science of Computer Programming (SCP), vol. 93, pp. 65-85, 2014.",
+    "italicVenue": "Science of Computer Programming (SCP)"
+  },
+  {
+    "year": 2014,
+    "category": "conference-papers",
+    "authors": "Carlos Souza and Eduardo Figueiredo.",
+    "title": "How Do Programmers Use Optional Typing? An Empirical Study",
+    "citation": ". In proceedings of the 13th International Conference on Modularity (Modularity), Lugano, Switzerland, 22-25 April 2014."
+  },
+  {
+    "year": 2014,
+    "category": "conference-papers",
+    "authors": "Juliana Padilha, Juliana Pereira, Eduardo Figueiredo, Jussara Almeida, Alessandro Garcia, and Claudio Sant'Anna.",
+    "title": "On the Effectiveness of Concern Metrics to Detect Code Smells: An Empirical Study",
+    "citation": ". In proceedings of the 26th International Conference on Advanced Information Systems Engineering (CAiSE), Thessaloniki, Greece, 18-20 June 2014."
+  },
+  {
+    "year": 2014,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Juliana Alves Pereira, Lucas Garcia, and Luciana Lourdes.",
+    "title": "On the Evaluation of an Open Software Engineering Course",
+    "citation": ". In proceedings of the 44th Annual Frontiers in Education Conference (FIE), Madrid, Spain, 22-25 October 2014."
+  },
+  {
+    "year": 2014,
+    "category": "conference-papers",
+    "authors": "Gustavo Vale, Eduardo Figueiredo, Ramon Abilio, and Heitor Costa.",
+    "title": "Bad Smells in Software Product Lines: A Systematic Review",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Components, Architectures and Reuse (SBCARS), Maceio, Brazil, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "conference-papers",
+    "authors": "Pericles Alves, Eduardo Figueiredo, and Fabiano Ferrari.",
+    "title": "Avoiding Code Pitfalls in Aspect-Oriented Programming",
+    "citation": ". In proceedings of the Brazilian Symposium on Programming Languages (SBLP), Maceio, Brazil, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "conference-papers",
+    "authors": "Lucas Machado, Juliana Pereira, Lucas Garcia, and Eduardo Figueiredo.",
+    "title": "SPLConfig: Product Configuration in Software Product Line",
+    "citation": ". In proceedings of the Brazilian Conference on Software (CBSoft), Tools Session, Maceio, Brazil, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "conference-papers",
+    "authors": "Ramon Abilio, Gustavo Vale, Johnatan Oliveira, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "A Code Smell Detection Tool for Compositional-based Software Product Lines",
+    "citation": ". In proceedings of the Brazilian Conference on Software (CBSoft), Tools Session, Maceio, Brazil, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "conference-papers",
+    "authors": "Luiz Paulo Ferreira and Eduardo Figueiredo.",
+    "title": "Teaching Software Development in the Cloud: A Platform Fed by Software Industry Problems",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), FEES, Maceio, Brazil, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "workshop-papers",
+    "authors": "Bruno Cardoso and Eduardo Figueiredo.",
+    "title": "Co-Occurrence of Design Patterns and Bad Smells in Software Systems: A Systematic Literature Review",
+    "citation": ". In proceedings of the Workshop on Software Modularity (WMod), co-allocated with CBSoft, Maceio, Brazil, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "workshop-papers",
+    "authors": "Gustavo Vale, Luiz Paulo Coelho Ferreira, and Eduardo Figueiredo.",
+    "title": "On the Detection of God Class in Aspect-Oriented Programming: An Empirical Study",
+    "citation": ". In proceedings of the Workshop on Software Modularity (WMod), co-allocated with CBSoft, Maceio, Brazil, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "workshop-papers",
+    "authors": "Alexandre Paiva and Eduardo Figueiredo.",
+    "title": "Do Concern Metrics Support Code Clone Detection",
+    "citation": "? In proceedings of the Workshop on Software Modularity (WMod), co-allocated with CBSoft, Maceio, Brazil, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "portuguese",
+    "authors": "Mauricio Souza, Matheus Evangelista, and Eduardo Figueiredo.",
+    "title": "Expectativas e Percepções sobre a Gerência de Configuração de Software: Um Survey",
+    "citation": ". Anais do Simpósio Brasileiro de Qualidade de Software (SBQS), Blumenau, SC, 4-8 August 2014."
+  },
+  {
+    "year": 2014,
+    "category": "portuguese",
+    "authors": "Lucas Garcia, Ingridy Martins, Luiz Ferreira, and Eduardo Figueiredo.",
+    "title": "Avaliação por Meio de Questionários de um Curso Online para Engenharia de Software",
+    "citation": ". Anais do Fórum de Educação em Engenharia de Software (FEES), Maceio, AL, 27 September-3 October 2014."
+  },
+  {
+    "year": 2014,
+    "category": "portuguese",
+    "authors": "Johnatan Oliveira, Priscila Souza, and Eduardo Figueiredo.",
+    "title": "Uma Avaliação de Ferramentas de Modelagem de Software",
+    "citation": ". Anais do Simpósio Mineiro de Engenharia de Software (SMES), Belo Horizonte, MG, 2014."
+  },
+  {
+    "year": 2014,
+    "category": "portuguese",
+    "authors": "Bruno Rodrigues, Daniel Souza, and Eduardo Figueiredo.",
+    "title": "Avaliando Acoplamento em Atividades de Manutenção",
+    "citation": ". Anais do Simpósio Mineiro de Engenharia de Software (SMES), Belo Horizonte, MG, 2014."
+  },
+  {
+    "year": 2013,
+    "category": "journal-papers",
+    "authors": "Uira Kulesza, Sergio Soares, Christina Chavez, Fernando Castor, Paulo Borba, Carlos Lucena, Paulo Masiero, Claudio Sant'Anna, Fabiano Ferrari, Vander Alves, Roberta Coelho, Eduardo Figueiredo, et al.",
+    "title": "The Crosscutting Impact of the AOSD Brazilian Research Community",
+    "citation": ". Journal of Systems and Software (JSS), vol. 86, issue 4, pp. 905-933, 2013.",
+    "italicVenue": "Journal of Systems and Software (JSS)"
+  },
+  {
+    "year": 2013,
+    "category": "conference-papers",
+    "authors": "Alcemir Santos, Felipe Gaia, Eduardo Figueiredo, Pedro Santos Neto, and Joao Araujo.",
+    "title": "Test-based SPL Extraction: An Exploratory Study",
+    "citation": ". In proceedings of the 28th ACM Symposium on Applied Computing (SAC), Software Engineering Track, pp. 1031-1036, Coimbra, Portugal, 18-22 March 2013."
+  },
+  {
+    "year": 2013,
+    "category": "conference-papers",
+    "authors": "Juliana Alves Pereira, Carlos Souza, Eduardo Figueiredo, Ramon Abilio, Gustavo Vale, and Heitor Costa.",
+    "title": "Software Variability Management: An Exploratory Study with Two Feature Modeling Tools",
+    "citation": ". In proceedings of the Brazilian Symposium on Software Components, Architectures and Reuse (SBCARS), Brasilia, Brazil, 29 September-4 October 2013."
+  },
+  {
+    "year": 2013,
+    "category": "conference-papers",
+    "authors": "Hayllander Blonski, Juliana Padilha, Marina Barbosa, Diogo Santana, and Eduardo Figueiredo.",
+    "title": "ConcernMeBS: Metrics-based Detection of Code Smells",
+    "citation": ". In proceedings of the Brazilian Conference on Software (CBSoft), Tools Session, Brasilia, Brazil, 29 September-4 October 2013."
+  },
+  {
+    "year": 2013,
+    "category": "workshop-papers",
+    "authors": "Everton Guimaraes, Alessandro Garcia, Eduardo Figueiredo, and Yuanfang Cai.",
+    "title": "Prioritizing Software Anomalies with Software Metrics and Architecture Blueprints: A Controlled Experiment",
+    "citation": ". In proceedings of the Workshop on Modeling in Software Engineering (MiSE), co-located with ICSE'13, San Francisco, CA, 18-19 May 2013."
+  },
+  {
+    "year": 2013,
+    "category": "workshop-papers",
+    "authors": "Juliana Padilha, Eduardo Figueiredo, Claudio Sant'Anna, and Alessandro Garcia.",
+    "title": "Detecting God Methods with Concern Metrics: An Exploratory Study",
+    "citation": ". In proceedings of the 7th Latin-American Workshop on Aspect-Oriented Software Development (LA-WASP), co-allocated with CBSoft, Brasilia, Brazil, 29 September 2013."
+  },
+  {
+    "year": 2013,
+    "category": "portuguese",
+    "authors": "Juliana Alves Pereira, Lucas Garcia, and Eduardo Figueiredo.",
+    "title": "Proposta e Avaliação de Educação Aberta para Engenharia de Software",
+    "citation": ". Anais do Fórum de Educação em Engenharia de Software (FEES), co-allocated with SBES 2013, Brasilia, DF, 29 September-4 October 2013."
+  },
+  {
+    "year": 2013,
+    "category": "portuguese",
+    "authors": "Juliana Alves Pereira, Eduardo Figueiredo, and Thiago Noronha.",
+    "title": "Modelo Computacional para Apoiar a Configuração de Produtos em Linha de Produtos de Software",
+    "citation": ". Anais do Workshop de Engenharia de Software Baseada em Busca (WESB), co-allocated with CBSoft 2013, Brasilia, DF, 29 September 2013."
+  },
+  {
+    "year": 2013,
+    "category": "portuguese",
+    "authors": "Juliana Alves Pereira and Eduardo Figueiredo.",
+    "title": "Configuração de Produtos em Linha de Produtos de Software",
+    "citation": ". Anais do Workshop de Teses e Dissertações em Engenharia de Software (WTDSoft), co-allocated with CBSoft 2013, Brasilia, DF, 29 September-4 October 2013."
+  },
+  {
+    "year": 2013,
+    "category": "portuguese",
+    "authors": "Ramon Abilio, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "Critérios e Diretrizes para o Desenvolvimento de Linhas de Produtos de Software Manuteníveis",
+    "citation": ". Anais do Workshop de Teses e Dissertações em Engenharia de Software (WTDSoft), co-allocated with CBSoft 2013, Brasilia, DF, 29 September-4 October 2013."
+  },
+  {
+    "year": 2013,
+    "category": "portuguese",
+    "authors": "Carlos Souza, Eduardo Figueiredo, and Marco Tulio Valente.",
+    "title": "Tipar ou não tipar? Compreendendo quais Fatores Influenciam a Escolha por um Sistema de Tipos",
+    "citation": ". Anais do Workshop Brasileiro de Visualização, Evolução e Manutenção de Software (VEM), co-allocated with CBSoft 2013, Brasilia, DF, 29 September 2013."
+  },
+  {
+    "year": 2013,
+    "category": "portuguese",
+    "authors": "Cleice Souza, Claudia Souza, Fernanda Alencar, Jaelson Castro, Paulo Cavalcanti, Monique Soares, Gabriela Guedes, and Eduardo Figueiredo.",
+    "title": "Avaliação de Modelos i* com o Processo AIRDoc-i*",
+    "citation": ". Anais do Workshop Brasileiro de Engenharia de Requisitos (ER@BR), co-allocated with RE 2013, Rio de Janeiro, 16 July 2013."
+  },
+  {
+    "year": 2012,
+    "category": "journal-papers",
+    "authors": "Eduardo Figueiredo, Claudio Sant'Anna, Alessandro Garcia, and Carlos Lucena.",
+    "title": "Applying and Evaluating Concern-Sensitive Design Heuristics",
+    "citation": ". Journal of Systems and Software (JSS), vol. 85, no. 2, pp. 227-243, 2012.",
+    "italicVenue": "Journal of Systems and Software (JSS)"
+  },
+  {
+    "year": 2012,
+    "category": "journal-papers",
+    "authors": "Jose Maria Conejero, Eduardo Figueiredo, Alessandro Garcia, Juan Hernandez, and Elena Jurado.",
+    "title": "On the Relationship of Concern Metrics and Requirements Maintainability",
+    "citation": ". Information and Software Technology (IST), vol. 54, no. 2, pp. 212-238, 2012.",
+    "italicVenue": "Information and Software Technology (IST)"
+  },
+  {
+    "year": 2012,
+    "category": "conference-papers",
+    "authors": "Pericles Alves, Diogo Santana, and Eduardo Figueiredo.",
+    "title": "ConcernReCS: Finding Code Smells in Software Aspectization",
+    "citation": ". In proceedings of the 34th International Conference on Software Engineering (ICSE), Informal Research Demonstration, Zurich, Switzerland, 2-9 June 2012."
+  },
+  {
+    "year": 2012,
+    "category": "conference-papers",
+    "authors": "Felipe Gaia, Gabriel Ferreira, Eduardo Figueiredo, and Marcelo Maia.",
+    "title": "Quantitative Assessment of Aspectual Feature Modules for Evolving Software Product Lines",
+    "citation": ". In proceedings of the 16th Brazilian Symposium on Programming Languages (SBLP), Natal, Brazil, 24-28 September 2012."
+  },
+  {
+    "year": 2012,
+    "category": "conference-papers",
+    "authors": "Pericles Alves, Igor Costa, Fernando Pereira, and Eduardo Figueiredo.",
+    "title": "Parameter Based JIT Specialization",
+    "citation": ". In proceedings of the 16th Brazilian Symposium on Programming Languages (SBLP), Natal, Brazil, 24-28 September 2012."
+  },
+  {
+    "year": 2012,
+    "category": "portuguese",
+    "authors": "Juliana Padilha and Eduardo Figueiredo.",
+    "title": "Detectando Code Smells com Métricas de Interesse",
+    "citation": ". Anais do Workshop de Teses e Dissertações em Engenharia de Software (WTDSoft), co-allocated with CBSoft 2012, Natal, RN, 23-28 September 2012."
+  },
+  {
+    "year": 2012,
+    "category": "portuguese",
+    "authors": "Alcemir Santos, Eduardo Figueiredo, and Pedro Neto.",
+    "title": "Uso de Testes na Identificação de Características e Extração de Linha de Produtos de Software",
+    "citation": ". Anais do Workshop de Teses e Dissertações em Engenharia de Software (WTDSoft), co-allocated with CBSoft 2012, Natal, RN, 23-28 September 2012."
+  },
+  {
+    "year": 2012,
+    "category": "portuguese",
+    "authors": "Ramon Abilio, Pedro Teles, Heitor Costa, and Eduardo Figueiredo.",
+    "title": "Uma Revisão Sistemática de Métricas Contemporâneas de Manutenibilidade de Sistemas",
+    "citation": ". Anais do Simpósio Brasileiro de Componentes, Arquiteturas e Reutilização de Software (SBCARS), co-allocated with CBSoft 2012, Natal, RN, 23-28 September 2012."
+  },
+  {
+    "year": 2012,
+    "category": "portuguese",
+    "authors": "Thiago Reis, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "Ferramenta Interativa para Apoio ao Scrum e MPS.Br",
+    "citation": ". Anais do VI Workshop em Desenvolvimento Rápido de Aplicações (WDRA), co-allocated with SBQS 2012, Fortaleza, CE, 15 June 2012."
+  },
+  {
+    "year": 2012,
+    "category": "portuguese",
+    "authors": "Juliana Pereira, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "Linha de Produtos de Software - Conceitos e Ferramentas",
+    "citation": ". Anais da Escola Regional de Informática de Minas Gerais (ERI-MG), co-allocated with SMC 2012, Juiz de Fora, MG, 23-24 November 2012."
+  },
+  {
+    "year": 2012,
+    "category": "portuguese",
+    "authors": "Thiago Reis, Eduardo Figueiredo, and Heitor Costa.",
+    "title": "ScrumMPS: Uma Ferramenta de Apoio ao Scrum e MPS.Br",
+    "citation": ". Anais do Workshop Mineiro de Sistemas de Informação (WMSI), co-allocated with SMC 2012, Juiz de Fora, MG, 21-22 November 2012."
+  },
+  {
+    "year": 2012,
+    "category": "portuguese",
+    "authors": "Juliana Pereira and Eduardo Figueiredo.",
+    "title": "Estudo Exploratório para Avaliação de uma Ferramenta de Gerência de Projetos",
+    "citation": ". Anais do Workshop Mineiro de Sistemas de Informação (WMSI), co-allocated with SMC 2012, Juiz de Fora, MG, 21-22 November 2012."
+  },
+  {
+    "year": 2012,
+    "category": "portuguese",
+    "authors": "Thieres Nardy Dias, Eduardo Figueiredo, and Rodrigo Geraldo Ribeiro.",
+    "title": "Resolvedores SAT para Verificação de Consistência em Modelos de Características",
+    "citation": ". Anais do Workshop Mineiro de Sistemas de Informação (WMSI), co-allocated with SMC 2012, Juiz de Fora, MG, 21-22 November 2012."
+  },
+  {
+    "year": 2011,
+    "category": "books",
+    "authors": "Eduardo Figueiredo.",
+    "title": "Concern-Oriented Heuristic Assessment of Design Stability: Evaluating New Generation Modular Software Technologies.",
+    "citation": " Lambert Academic Publishing (LAP), 232 pages, 2011. ISBN: 3844301402.",
+    "italicTitle": true
+  },
+  {
+    "year": 2011,
+    "category": "books",
+    "authors": "Claudia Ayala, Simone Barbosa, Hugo Estrada, Maria Lencastre, and Eduardo Figueiredo.",
+    "title": "Proceedings of the 2nd Ibero-American Conference on Software Engineering (CIbSE) and 14th Workshop on Requirements Engineering (WER).",
+    "citation": " Creacteve / PUC-Rio, 460 pages, 2011. ISBN: 9788580060324.",
+    "italicTitle": true
+  },
+  {
+    "year": 2011,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Alessandro Garcia, Marcelo Maia, Gabriel Ferreira, Camila Nunes, and Jon Whittle.",
+    "title": "On the Impact of Crosscutting Concern Projection on Code Measurement",
+    "citation": ". In proceedings of the 10th International Conference on Aspect-Oriented Software Development (AOSD), Porto de Galinhas, Brazil, 21-25 March 2011."
+  },
+  {
+    "year": 2011,
+    "category": "conference-papers",
+    "authors": "Camila Nunes, Alessandro Garcia, Eduardo Figueiredo, and Carlos Lucena.",
+    "title": "Revealing Mistakes on Concern Mapping Tasks: An Experimental Evaluation",
+    "citation": ". In proceedings of the European Conference on Software Maintenance and Reengineering (CSMR), Oldenburg, Germany, 1-4 March 2011."
+  },
+  {
+    "year": 2011,
+    "category": "conference-papers",
+    "authors": "Marcus Couto, Marco Valente, and Eduardo Figueiredo.",
+    "title": "Extracting Software Product Lines: A Case Study Using Conditional Compilation",
+    "citation": ". In proceedings of the European Conference on Software Maintenance and Reengineering (CSMR), Oldenburg, Germany, 1-4 March 2011."
+  },
+  {
+    "year": 2011,
+    "category": "conference-papers",
+    "authors": "Gabriel Ferreira, Felipe Gaia, Eduardo Figueiredo, and Marcelo Maia.",
+    "title": "On the Use of Feature-Oriented Programming for Evolving Software Product Lines: A Comparative Study",
+    "citation": ". In proceedings of the 15th Brazilian Symposium on Programming Languages (SBLP), Sao Paulo, Brazil, 29-30 September 2011."
+  },
+  {
+    "year": 2011,
+    "category": "conference-papers",
+    "authors": "Christina Chavez, Uira Kulesza, Sergio Soares, Paulo Borba, Carlos Lucena, Paulo Masiero, Claudio Sant'Anna, Eduardo Piveta, Fabiano Ferrari, Fernando Castor, Roberta Coelho, Vander Alves, Lyrene Silva, Paulo Pires, Nabor Mendonca, Eduardo Figueiredo, et al.",
+    "title": "The AOSD Community in Brazil and its Crosscutting Impact",
+    "citation": ". In proceedings of the 25th Brazilian Symposium on Software Engineering (SBES), Special Track: SBES is 25, Sao Paulo, Brazil, 28-30 September 2011."
+  },
+  {
+    "year": 2011,
+    "category": "workshop-papers",
+    "authors": "Pericles Alves, Alcemir Santos, Eduardo Figueiredo, and Fabiano Ferrari.",
+    "title": "How do Programmers Learn AOP? An Exploratory Study of Recurring Mistakes",
+    "citation": ". In proceedings of the 5th Latin-American Workshop on Aspect-Oriented Software Development (LA-WASP), Sao Paulo, Brazil, 26 September 2011."
+  },
+  {
+    "year": 2011,
+    "category": "workshop-papers",
+    "authors": "Roberta Arcoverde, Alessandro Garcia, and Eduardo Figueiredo.",
+    "title": "Understanding the Longevity of Code Smells: Preliminary Results of an Explanatory Survey",
+    "citation": ". In proceedings of the 4th Workshop on Refactoring Tools (WRT), co-located with ICSE'11, Honolulu, Hawaii, 21 March 2011."
+  },
+  {
+    "year": 2011,
+    "category": "portuguese",
+    "authors": "Lucas Meirelles, Daniela Peixoto, Elizabeth Monsalve, Eduardo Figueiredo, Vera Werneck, Julio Leite, Rodolfo Resende, and Clarindo Padua.",
+    "title": "Uso de Jogos para o Ensino de Engenharia de Software",
+    "citation": ". Anais do VI Simpósio Brasileiro de Engenharia de Software (SBES), V Fórum de Educação em Engenharia de Software, Sao Paulo, SP, 28 September 2011."
+  },
+  {
+    "year": 2010,
+    "category": "conference-papers",
+    "authors": "Fabiano Ferrari, Rachel Burrows, Otavio Lemos, Alessandro Garcia, Eduardo Figueiredo, Nelio Cacho, Frederico Lopes, Nathalia Temudo, Liana Silva, Sergio Soares, Awais Rashid, Paulo Masiero, Thais Batista, and Jose Maldonado.",
+    "title": "An Exploratory Study of Fault-Proneness in Evolving Aspect-Oriented Programs",
+    "citation": ". In proceedings of the 32nd International Conference on Software Engineering (ICSE), pp. 65-74, Cape Town, South Africa, 2-8 May 2010."
+  },
+  {
+    "year": 2010,
+    "category": "conference-papers",
+    "authors": "Glauco Carneiro, Marcos Silva, Leandra Mara, Eduardo Figueiredo, Claudio Sant'Anna, Alessandro Garcia, and Manoel Mendonca.",
+    "title": "Identifying Code Smells with Multiple Concern Views",
+    "citation": ". In proceedings of the 24th Brazilian Symposium on Software Engineering (SBES), Salvador, 27 September-1 October 2010. Best paper."
+  },
+  {
+    "year": 2010,
+    "category": "conference-papers",
+    "authors": "Ana Luisa Medeiros, Eduardo Figueiredo, Ismenia Galvao, Alessandro Garcia, Thais Batista, and Claudio Sant'Anna.",
+    "title": "Concern-based Assessment of Architectural Stability: A Comparative Study",
+    "citation": ". In proceedings of the 4th Brazilian Symposium on Software Components, Architectures and Reuse (SBCARS), Salvador, 27-29 September 2010."
+  },
+  {
+    "year": 2010,
+    "category": "workshop-papers",
+    "authors": "Francisco Dantas, Eduardo Figueiredo, Alessandro Garcia, Claudio Sant'Anna, Uira Kulesza, Nelio Cacho, Sergio Soares, Thais Batista, Roberta Coelho, Mauricio Alferez, Ana Moreira, Afonso Pimentel, and Joao Araujo.",
+    "title": "Benchmarking Stability of Aspect-Oriented Product-Line Decompositions",
+    "citation": ". In proceedings of the 4th Workshop on Assessment of Contemporary Modularization Techniques (ACoM), co-located with SPLC'10, Jeju Island, South Korea, 14 September 2010."
+  },
+  {
+    "year": 2009,
+    "category": "journal-papers",
+    "authors": "Fernando Castor Filho, Nelio Cacho, Eduardo Figueiredo, Alessandro Garcia, Cecilia Rubira, Jefferson Silva de Amorim, and Hitalo Oliveira da Silva.",
+    "title": "On the Modularization and Reuse of Exception Handling with Aspects",
+    "citation": ". Software: Practice and Experience (SP&E), vol. 39, issue 17, pp. 1377-1417, 2009.",
+    "italicVenue": "Software: Practice and Experience (SP&E)"
+  },
+  {
+    "year": 2009,
+    "category": "journal-papers",
+    "authors": "Bruno Silva, Eduardo Figueiredo, Alessandro Garcia, and Daltro Nunes.",
+    "title": "Refactoring of Crosscutting Concerns with Metaphor-Based Heuristics",
+    "citation": ". Electronic Notes in Theoretical Computer Science (ENTCS), vol. 233, pp. 105-125, 2009.",
+    "italicVenue": "Electronic Notes in Theoretical Computer Science (ENTCS)"
+  },
+  {
+    "year": 2009,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Bruno Silva, Claudio Sant'Anna, Alessandro Garcia, Jon Whittle, and Daltro Nunes.",
+    "title": "Crosscutting Patterns and Design Stability: An Exploratory Analysis",
+    "citation": ". In proceedings of the 17th International Conference on Program Comprehension (ICPC), pp. 138-147, Vancouver, Canada, 17-19 May 2009."
+  },
+  {
+    "year": 2009,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Jon Whittle, and Alessandro Garcia.",
+    "title": "ConcernMorph: Metrics-based Detection of Crosscutting Patterns",
+    "citation": ". In proceedings of the 7th joint meeting of the European Software Engineering Conference (ESEC) and the ACM SIGSOFT Symposium on the Foundations of Software Engineering (FSE), demo session, Amsterdam, The Netherlands, 24-28 August 2009."
+  },
+  {
+    "year": 2009,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Claudio Sant'Anna, Alessandro Garcia, and Carlos Lucena.",
+    "title": "Applying and Evaluating Concern-Sensitive Design Heuristics",
+    "citation": ". In proceedings of the 23rd Brazilian Symposium on Software Engineering (SBES), Fortaleza, 5-9 October 2009."
+  },
+  {
+    "year": 2009,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Ismenia Galvao, Safoora Shakil Khan, Alessandro Garcia, Claudio Sant'Anna, Afonso Pimentel, Ana Luisa Medeiros, Lyrene Fernandes, Thais Batista, Rita Ribeiro, Pim van den Broek, Mehmet Aksit, Steffen Zschaler, and Ana Moreira.",
+    "title": "Detecting Architecture Instabilities with Concern Traces: An Exploratory Study",
+    "citation": ". In proceedings of the Joint 8th Working IEEE/IFIP Conference on Software Architecture (WICSA) and the 3rd European Conference on Software Architecture (ECSA), pp. 261-264, Cambridge, UK, 14-17 September 2009."
+  },
+  {
+    "year": 2009,
+    "category": "conference-papers",
+    "authors": "Jose Conejero, Eduardo Figueiredo, Alessandro Garcia, Juan Hernandez, and Elena Jurado.",
+    "title": "Early Crosscutting Metrics as Predictors of Software Instability",
+    "citation": ". In proceedings of the 47th International Conference Objects, Models, Components, Patterns (TOOLS), pp. 136-156, Zurich, Switzerland, 29 June-3 July 2009."
+  },
+  {
+    "year": 2009,
+    "category": "conference-papers",
+    "authors": "Bruno Silva, Eduardo Figueiredo, Alessandro Garcia, and Daltro Nunes.",
+    "title": "On the Support and Application of Macro-Refactorings for Crosscutting Concerns",
+    "citation": ". In proceedings of the 3rd Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS), Natal, Brazil, 9-11 September 2009."
+  },
+  {
+    "year": 2009,
+    "category": "workshop-papers",
+    "authors": "Alessandro Garcia, Eduardo Figueiredo, Claudio Sant'Anna, Monica Pinto, and Lidia Fuentes.",
+    "title": "Representing Architectural Aspects with a Symmetric Approach",
+    "citation": ". In proceedings of the Workshop on Early Aspects (EA), co-located with AOSD'09, pp. 25-30, Charlottesville, Virginia, USA, 3 March 2009."
+  },
+  {
+    "year": 2009,
+    "category": "workshop-papers",
+    "authors": "Bruno Silva, Eduardo Figueiredo, Alessandro Garcia, and Daltro Nunes.",
+    "title": "Directives for Concern-Driven Code Refactorings",
+    "citation": ". In proceedings of the 3rd Latin American Workshop on Aspect-Oriented Software Development (LA-WASP), co-located with SBES'09, Fortaleza, Brazil, 4-5 October 2009."
+  },
+  {
+    "year": 2009,
+    "category": "final-projects",
+    "authors": "Eduardo Figueiredo.",
+    "title": "Concern-Oriented Heuristic Assessment of Design Stability.",
+    "citation": " PhD Thesis, 203 pages. Advisors: Jon Whittle and Alessandro Garcia. Computing Department, Lancaster University, Lancaster, October 2009.",
+    "italicTitle": true
+  },
+  {
+    "year": 2008,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Nelio Cacho, Claudio Sant'Anna, Mario Monteiro, Uira Kulesza, Alessandro Garcia, Sergio Soares, Fabiano Ferrari, Safoora Khan, Fernando Filho, and Francisco Dantas.",
+    "title": "Evolving Software Product Lines with Aspects: An Empirical Study on Design Stability",
+    "citation": ". In proceedings of the 30th International Conference on Software Engineering (ICSE), pp. 261-270, Leipzig, Germany, 10-18 May 2008."
+  },
+  {
+    "year": 2008,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo and Alessandro Garcia.",
+    "title": "Concern-Sensitive Heuristic Assessment of Aspect-Oriented Design",
+    "citation": ". In proceedings of the 22nd European Conference on Object-Oriented Programming (ECOOP), Paphos, Cyprus, 7-11 July 2008. Doctoral Symposium."
+  },
+  {
+    "year": 2008,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Claudio Sant'Anna, Alessandro Garcia, Thiago T.",
+    "title": "Bartolomei, Walter Cazzola, and Alessandro Marchetto. On the Maintainability of Aspect-Oriented Software: A Concern-Oriented Measurement Framework",
+    "citation": ". In proceedings of the 12th European Conference on Software Maintenance and Reengineering (CSMR), pp. 183-192, Athens, Greece, 1-4 April 2008."
+  },
+  {
+    "year": 2008,
+    "category": "conference-papers",
+    "authors": "Nelio Cacho, Fernando Castor Filho, Alessandro Garcia, and Eduardo Figueiredo.",
+    "title": "EJFlow: Taming Exceptional Control Flows in Aspect-Oriented Programming",
+    "citation": ". In proceedings of the 7th International Conference on Aspect-Oriented Software Development (AOSD), pp. 72-83, Brussels, Belgium, 31 March-4 April 2008."
+  },
+  {
+    "year": 2008,
+    "category": "workshop-papers",
+    "authors": "Bruno Silva, Eduardo Figueiredo, Alessandro Garcia, and Daltro Nunes.",
+    "title": "Refactoring of Crosscutting Concerns with Metaphor-Based Heuristics",
+    "citation": ". In proceedings of the 2nd International Workshop on Software Quality and Maintainability (SQM), co-located with CSMR'08, Athens, Greece, 1 April 2008."
+  },
+  {
+    "year": 2007,
+    "category": "conference-papers",
+    "authors": "Philip Greenwood, Thiago Bartolomei, Eduardo Figueiredo, Marcos Dosea, Alessandro Garcia, Nelio Cacho, Claudio Sant'Anna, Sergio Soares, Paulo Borba, Uira Kulesza, and Awais Rashid.",
+    "title": "On the Impact of Aspectual Decompositions on Design Stability: An Empirical Study",
+    "citation": ". In proceedings of the 21st European Conference on Object-Oriented Programming (ECOOP), pp. 176-200, Berlin, Germany, 30 July-3 August 2007."
+  },
+  {
+    "year": 2007,
+    "category": "conference-papers",
+    "authors": "Claudio Sant'Anna, Eduardo Figueiredo, Alessandro Garcia, and Carlos Lucena.",
+    "title": "On the Modularity of Software Architectures: A Concern-Driven Measurement Framework",
+    "citation": ". In proceedings of the 1st European Conference on Software Architecture (ECSA), pp. 207-224, Madrid, Spain, 24-26 September 2007."
+  },
+  {
+    "year": 2007,
+    "category": "workshop-papers",
+    "authors": "Phil Greenwood, Alessandro Garcia, Awais Rashid, Eduardo Figueiredo, Claudio Sant'Anna, Nelio Cacho, Americo Sampaio, Sergio Soares, Paulo Borba, Marcos Dosea, Ricardo Ramos, Uira Kulesza, Lyrene Fernandes, Thiago Bartolomei, Monica Pinto, Lidia Fuentes, Nadia Gamez, Ana Moreira, Joao Araujo, Thais Batista, Ana Medeiros, Francisco Dantas, Jan Wloka, Christina Chavez, Robert France, and Isabel Brito.",
+    "title": "On the Contributions of an End-to-End AOSD Testbed",
+    "citation": ". In proceedings of the Workshop in Aspect-Oriented Requirements Engineering and Architecture Design (Early Aspects), co-allocated with ICSE'07, Minneapolis, USA, 21 May 2007."
+  },
+  {
+    "year": 2007,
+    "category": "workshop-papers",
+    "authors": "Claudio Sant'Anna, Eduardo Figueiredo, Alessandro Garcia, and Carlos Lucena.",
+    "title": "On the Modularity Assessment of Software Architectures: Do my architectural concerns count",
+    "citation": "? In proceedings of the 1st Workshop on Aspects in Architectural Description (AARCH), co-allocated with AOSD'07, Vancouver, Canada, 12 March 2007."
+  },
+  {
+    "year": 2007,
+    "category": "portuguese",
+    "authors": "Eduardo Figueiredo, Carlos Lucena, and Alessandro Garcia.",
+    "title": "Uma Abordagem Quantitativa para Desenvolvimento de Software Orientado a Aspectos",
+    "citation": ". Anais do VI Simpósio Brasileiro de Qualidade de Software (SBQS), pp. 501-515; third place in the Concurso de Teses e Dissertações em Qualidade de Software (CTD-QS), Master's category, Porto de Galinhas, PE, 25-29 June 2007."
+  },
+  {
+    "year": 2007,
+    "category": "portuguese",
+    "authors": "Eduardo Figueiredo, Cidiane Lobato, Klessis Dias, Julio Leite, and Carlos Lucena.",
+    "title": "Um Jogo para o Ensino de Engenharia de Software Centrado na Perspectiva de Evolução",
+    "citation": ". Anais do XV Workshop sobre Educação em Computação (WEI), pp. 37-46, co-allocated with the XXVII Congresso da SBC, Rio de Janeiro, 5 July 2007."
+  },
+  {
+    "year": 2007,
+    "category": "technical-reports",
+    "authors": "Bedir Tekinerdogan, Alessandro Garcia, Claudio Sant'Anna, Eduardo Figueiredo, Monica Pinto, and Lidia Fuentes.",
+    "title": "Approach for Modeling Aspects in Architectural Views",
+    "citation": ". Technical Report, Deliverable D77, 49 pages. AOSD-Europe Project, February 2007."
+  },
+  {
+    "year": 2006,
+    "category": "journal-papers",
+    "authors": "Alessandro Garcia, Claudio Sant'Anna, Eduardo Figueiredo, Uira Kulesza, Carlos Lucena, and Arndt von Staa.",
+    "title": "Modularizing Design Patterns with Aspects: A Quantitative Study",
+    "citation": ". LNCS Transactions on Aspect-Oriented Software Development I (TAOSD), vol. 3880, pp. 36-74, 2006.",
+    "italicVenue": "LNCS Transactions on Aspect-Oriented Software Development I (TAOSD)"
+  },
+  {
+    "year": 2006,
+    "category": "conference-papers",
+    "authors": "Fernando Filho, Nelio Cacho, Eduardo Figueiredo, Raquel Maranhão, Alessandro Garcia, and Cecilia Rubira.",
+    "title": "Exceptions and Aspects: The Devil is in the Details",
+    "citation": ". In proceedings of the 4th ACM SIGSOFT Symposium on Foundations of Software Engineering (FSE), pp. 152-162, Portland, USA, 5-11 November 2006."
+  },
+  {
+    "year": 2006,
+    "category": "conference-papers",
+    "authors": "Eduardo Figueiredo, Alessandro Garcia, and Carlos Lucena.",
+    "title": "AJATO: an AspectJ Assessment Tool",
+    "citation": ". In proceedings of the 20th European Conference on Object-Oriented Programming (ECOOP), demo session D9, Nantes, France, 3-7 July 2006."
+  },
+  {
+    "year": 2006,
+    "category": "conference-papers",
+    "authors": "Antonio Oliveira, Luiz Cysneiros, Julio Leite, Eduardo Figueiredo, and Carlos Lucena.",
+    "title": "Integrating Scenarios, i*, and AspectT in the Context of Multi-Agent Systems",
+    "citation": ". In proceedings of the 16th Conference of the Center for Advanced Studies on Collaborative Research (CASCON), Article No. 16, Ontario, Canada, 16-19 October 2006."
+  },
+  {
+    "year": 2006,
+    "category": "conference-papers",
+    "authors": "Nelio Cacho, Claudio Sant'Anna, Eduardo Figueiredo, Alessandro Garcia, Thais Batista, and Carlos Lucena.",
+    "title": "Composing Design Patterns: A Scalability Study of Aspect-Oriented Programming",
+    "citation": ". In proceedings of the 5th International Conference on Aspect-Oriented Software Development (AOSD), pp. 109-121, Bonn, Germany, 20-24 March 2006."
+  },
+  {
+    "year": 2006,
+    "category": "workshop-papers",
+    "authors": "Thiago Bartolomei, Alessandro Garcia, Claudio Sant'Anna, and Eduardo Figueiredo.",
+    "title": "Towards a Unified Coupling Framework for Measuring Aspect-Oriented Programs",
+    "citation": ". In proceedings of the 3rd International Workshop on Software Quality Assurance (SOQUA), pp. 46-53, co-allocated with FSE'06, Portland, USA, 6 November 2006."
+  },
+  {
+    "year": 2006,
+    "category": "technical-reports",
+    "authors": "Eduardo Figueiredo, Cidiane Lobato, Klessis Dias, Julio Leite, and Carlos Lucena.",
+    "title": "SimulES: Um Jogo para o Ensino de Engenharia de Software",
+    "citation": ". Technical Report MCC 34/06, 42 pages. Computer Science Department, Pontifical Catholic University of Rio de Janeiro (PUC-Rio), Brazil, 2006."
+  },
+  {
+    "year": 2006,
+    "category": "technical-reports",
+    "authors": "Fernando Filho, Nelio Cacho, Eduardo Figueiredo, Raquel Maranhão, Alessandro Garcia, and Cecilia Rubira.",
+    "title": "Exceptions and Aspects: The Devil is in the Details",
+    "citation": ". Technical Report IC-06-08, 22 pages. Institute of Computing, State University of Campinas, Brazil, 2006."
+  },
+  {
+    "year": 2006,
+    "category": "final-projects",
+    "authors": "Eduardo Figueiredo.",
+    "title": "A Quantitative Approach to Aspect Oriented Software Development.",
+    "citation": " Master's Dissertation, 114 pages. Advisors: Carlos Lucena and Alessandro Garcia. Computer Science Department, Pontifical Catholic University of Rio de Janeiro (PUC-Rio), Rio de Janeiro, Brazil, March 2006.",
+    "italicTitle": true
+  },
+  {
+    "year": 2005,
+    "category": "conference-papers",
+    "authors": "Alessandro Garcia, Claudio Sant'Anna, Eduardo Figueiredo, Uira Kulesza, Carlos Lucena, and Arndt von Staa.",
+    "title": "Modularizing Design Patterns with Aspects: A Quantitative Study",
+    "citation": ". In proceedings of the 4th International Conference on Aspect-Oriented Software Development (AOSD), pp. 3-14, Chicago, USA, 14-18 March 2005."
+  },
+  {
+    "year": 2005,
+    "category": "workshop-papers",
+    "authors": "Eduardo Figueiredo, Alessandro Garcia, Claudio Sant'Anna, Uira Kulesza, and Carlos Lucena.",
+    "title": "Assessing Aspect-Oriented Artifacts: Towards a Tool-Supported Quantitative Method",
+    "citation": ". In proceedings of the 9th Workshop on Quantitative Approaches in Object-Oriented Software Engineering (QAOOSE), co-allocated with ECOOP'05, pp. 58-69, Glasgow, UK, 25 July 2005."
+  },
+  {
+    "year": 2005,
+    "category": "technical-reports",
+    "authors": "Nelio Cacho, Eduardo Figueiredo, Claudio Sant'Anna, Alessandro Garcia, Thais Batista, and Carlos Lucena.",
+    "title": "Aspect-Oriented Composition of Design Patterns: A Quantitative Assessment",
+    "citation": ". Technical Report MCC 34/05, 29 pages. Computer Science Department, Pontifical Catholic University of Rio de Janeiro (PUC-Rio), Brazil, 2005."
+  },
+  {
+    "year": 2005,
+    "category": "technical-reports",
+    "authors": "Eduardo Figueiredo and Arndt von Staa.",
+    "title": "Avaliação de um Modelo de Qualidade para Implementações Orientadas a Objetos e Orientadas a Aspectos",
+    "citation": ". Technical Report MCC 14/05, 29 pages. Computer Science Department, Pontifical Catholic University of Rio de Janeiro (PUC-Rio), Brazil, 2005."
+  },
+  {
+    "year": 2004,
+    "category": "portuguese",
+    "authors": "Alessandro Garcia, Claudio Sant'Anna, Uira Kulesza, Cidiane Lobato, Eduardo Figueiredo, Carlos Lucena, and Arndt von Staa.",
+    "title": "Aspectos @ PUC",
+    "citation": ". I Workshop Brasileiro de Desenvolvimento de Software Orientado a Aspectos (WASP), co-allocated with SBES'04, Brasilia, 18 October 2004. Poster."
+  },
+  {
+    "year": 2004,
+    "category": "technical-reports",
+    "authors": "Alessandro Garcia, Claudio Sant'Anna, Eduardo Figueiredo, Uira Kulesza, Carlos Lucena, and Arndt von Staa.",
+    "title": "Aspectizing Design Patterns: Rewards and Pitfalls",
+    "citation": ". Technical Report MCC 43/04, 21 pages. Computer Science Department, Pontifical Catholic University of Rio de Janeiro (PUC-Rio), Brazil, 2004."
+  },
+  {
+    "year": 2003,
+    "category": "portuguese",
+    "authors": "Eduardo Figueiredo and Marcelo Maia.",
+    "title": "Integração de uma Ferramenta de Refabricação de Software a um Ambiente de Desenvolvimento de Sistemas",
+    "citation": ". Seminário de Iniciação Científica da UFOP (SICUFOP), Ouro Preto, 24-26 November 2003. Abstract."
+  },
+  {
+    "year": 2003,
+    "category": "final-projects",
+    "authors": "Eduardo Figueiredo.",
+    "title": "Ferramenta para Seleção e Aplicação de Refactoring Automático a Programas Java.",
+    "citation": " Final Bachelor Project, 65 pages. Advisor: Marcelo Maia. Computer Science Department, Federal University of Ouro Preto (UFOP), Ouro Preto, 2003.",
+    "italicTitle": true
+  }
+]
