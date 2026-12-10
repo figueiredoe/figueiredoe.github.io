@@ -196,6 +196,21 @@ h3 {
   color: var(--text);
 }
 
+.hero-photo {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.hero-photo img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 .hero-panel {
   display: flex;
   justify-content: center;
