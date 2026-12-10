@@ -375,3 +375,21 @@ h3 {
     align-items: flex-start;
   }
 }
+
+.publication-type-icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--primary);
+  margin-right: 0.35rem;
+  vertical-align: -0.15em;
+}
+
+.publication-type-icon svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
