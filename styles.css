@@ -313,6 +313,12 @@ h3 {
   gap: 1.5rem;
 }
 
+.supervision-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
 .supervision-groups {
   display: grid;
   gap: 2rem;
@@ -320,6 +326,42 @@ h3 {
 
 .supervision-group h3 {
   margin-bottom: 0.75rem;
+}
+
+.supervision-person {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.supervision-photo {
+  width: 4.5rem;
+  height: 4.5rem;
+  flex: 0 0 4.5rem;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+
+.supervision-person-name {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+}
+
+.supervision-person-name a {
+  color: var(--primary);
+}
+
+.supervision-card .supervision-topic,
+.supervision-card .supervision-details {
+  color: var(--muted);
+}
+
+.supervision-card .supervision-details {
+  margin-top: 0.75rem;
+  font-size: 0.94rem;
 }
 
 .supervision-list {
@@ -343,8 +385,20 @@ h3 {
   font-weight: 600;
 }
 
-.supervision-item b {
-  color: var(--text);
+.supervision-item h4 {
+  margin-bottom: 0.5rem;
+}
+
+.supervision-item p {
+  margin: 0;
+}
+
+.supervision-item p + p {
+  margin-top: 0.35rem;
+}
+
+.supervision-item .supervision-details {
+  font-size: 0.94rem;
 }
 
 .affiliation-logos {
@@ -419,6 +473,7 @@ h3 {
   .about-grid,
   .research-grid,
   .project-grid,
+  .supervision-grid,
   .affiliation-logos {
     grid-template-columns: 1fr;
   }

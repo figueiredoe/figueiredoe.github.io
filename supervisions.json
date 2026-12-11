@@ -1,0 +1,422 @@
+[
+  {
+    "status": "ongoing",
+    "category": "postdoctoral-fellows",
+    "name": "Gustavo Andrade do Vale",
+    "profileUrl": "http://lattes.cnpq.br/7680327340827432",
+    "topic": "Evaluating the Quality of Artificial-Intelligence-Generated Code in Fixing Technical Debt and Merge Conflicts in Real-World Projects",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2025. (supervisor)",
+    "photo": "labsoft/gustavo-vale.jpg"
+  },
+  {
+    "status": "ongoing",
+    "category": "postdoctoral-fellows",
+    "name": "Fischer Jonatas Ferreira",
+    "profileUrl": "http://lattes.cnpq.br/1412888913678183",
+    "topic": "Testing of Resource-Intensive Software Systems",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2025. (supervisor)",
+    "photo": "labsoft/fischer-ferreira.jpg"
+  },
+  {
+    "status": "ongoing",
+    "category": "phd-supervisions",
+    "name": "Joao Paulo de Freitas Diniz",
+    "profileUrl": "http://lattes.cnpq.br/0483932775039246",
+    "topic": "Higher Order Mutation Testing",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2018. (supervisor)",
+    "photo": "labsoft/joao-paulo-diniz.png"
+  },
+  {
+    "status": "ongoing",
+    "category": "phd-supervisions",
+    "name": "Amanda Damasceno Santana",
+    "profileUrl": "http://lattes.cnpq.br/7840979346810774",
+    "topic": "Analyzing Code Smell Agglomerations in Software Systems",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2020. (supervisor)",
+    "photo": "labsoft/amanda-santana.png"
+  },
+  {
+    "status": "ongoing",
+    "category": "phd-supervisions",
+    "name": "Henrique Gomes Nunes",
+    "profileUrl": "http://lattes.cnpq.br/7606282211476691",
+    "topic": "Detecting Code Smells with Machine Learning Algorithms",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2021. (supervisor)",
+    "photo": "labsoft/henrique-nunes.jpg"
+  },
+  {
+    "status": "ongoing",
+    "category": "phd-supervisions",
+    "name": "Cleiton Silva Tavares",
+    "profileUrl": "http://lattes.cnpq.br/1929115389330037",
+    "topic": "Quality of LLM Generated Code",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2025. (supervisor).",
+    "photo": "labsoft/cleiton-silva.jpg"
+  },
+  {
+    "status": "ongoing",
+    "category": "phd-supervisions",
+    "name": "Pedro Saint Claire Garcia",
+    "profileUrl": "http://lattes.cnpq.br/0016878177988114",
+    "topic": "On the Impact of LLMs on Software Engineering Education",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2025. (supervisor)",
+    "photo": "labsoft/pedro-garcia.jpg"
+  },
+  {
+    "status": "ongoing",
+    "category": "phd-supervisions",
+    "name": "Saymon da Silva Souza",
+    "profileUrl": "http://lattes.cnpq.br/2503691168216707",
+    "topic": "Code Smell Detection and Refactoring with Language Models",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2026. (supervisor)",
+    "photo": "labsoft/saymon-souza.jpg"
+  },
+  {
+    "status": "ongoing",
+    "category": "msc-supervisions",
+    "name": "Felipe dos Santos Leao Ribeiro",
+    "profileUrl": "http://lattes.cnpq.br/6808620790160362",
+    "topic": "Bad Smells in JavaScript",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2022. (supervisor)",
+    "photo": "labsoft/felipe-ribeiro.jpg"
+  },
+  {
+    "status": "ongoing",
+    "category": "msc-supervisions",
+    "name": "Ivandeclei Mendes da Costa",
+    "profileUrl": "http://lattes.cnpq.br/1505197094782558",
+    "topic": "Large Language Models to Enhance Software Design Principles",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2025. (supervisor)",
+    "photo": "labsoft/ivandeclei-mendes.jpeg"
+  },
+  {
+    "status": "ongoing",
+    "category": "msc-supervisions",
+    "name": "Diego Pereira da Silva",
+    "profileUrl": "http://lattes.cnpq.br/",
+    "topic": "Software Engineering",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2026. (supervisor)",
+    "photo": "labsoft/john-doe.jpg"
+  },
+  {
+    "status": "ongoing",
+    "category": "msc-supervisions",
+    "name": "Joao Guilherme Mendanha Alves",
+    "profileUrl": "http://lattes.cnpq.br/0334741101210601",
+    "topic": "Device Interaction in IoT Systems",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 2026. (supervisor)",
+    "photo": "labsoft/joao-mendanha.jpeg"
+  },
+  {
+    "status": "previous",
+    "category": "postdoctoral-fellows",
+    "name": "Filipe Arantes Fernandes",
+    "profileUrl": "http://lattes.cnpq.br/1758554561833289",
+    "topic": "Identification of Challenges, Problems and Solutions in Methods, Techniques and Tools to Support Software Development for the Metaverse",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 01/05/2025 to 30/04/2026. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "postdoctoral-fellows",
+    "name": "Kattiana Fernandes Constantino",
+    "profileUrl": "http://lattes.cnpq.br/3081878651653793",
+    "topic": "Experimental Analysis of Code Quality in Machine Learning Based IoT Systems",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 01/06/2023 to 31/08/2024. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "postdoctoral-fellows",
+    "name": "Eduardo Moreira Fernandes",
+    "profileUrl": "http://lattes.cnpq.br/5812866317561441",
+    "topic": "Experimental Analysis of Code Quality in Machine Learning Based IoT Systems",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil, 01/03/2023 to 31/05/2023. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "phd-supervisions",
+    "name": "Euler Horta Marinho",
+    "profileUrl": "http://lattes.cnpq.br/7592044829276098",
+    "topic": "Characterizing Resource Interaction Failures in Mobile Applications",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 17/01/2025. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "phd-supervisions",
+    "name": "Igor Muzetti Pereira",
+    "profileUrl": "http://lattes.cnpq.br/5992551198618807",
+    "topic": "DevOps and CI/CD Pipeline: Exploring the IoT-related Projects Landscape",
+    "details": "Federal University of Ouro Preto (UFOP), Ouro Preto, Brazil. Viva: 13/09/2024. (co-supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "phd-supervisions",
+    "name": "Johnatan Alves de Oliveira",
+    "profileUrl": "http://lattes.cnpq.br/8326412898752830",
+    "topic": "Identifying and Evaluating Hard Skills of Software Developers from Source Code Analysis",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 10/07/2023. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "phd-supervisions",
+    "name": "Geanderson Esteves dos Santos",
+    "profileUrl": "http://lattes.cnpq.br/5959215636422122",
+    "topic": "Understanding Software Defects with Machine Learning",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 13/02/2023. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "phd-supervisions",
+    "name": "Kattiana Fernandes Constantino",
+    "profileUrl": "http://lattes.cnpq.br/3081878651653793",
+    "topic": "Finding Collaborations based on Co-Changed Files",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 15/07/2022. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "phd-supervisions",
+    "name": "Fischer Jonatas Ferreira",
+    "profileUrl": "http://lattes.cnpq.br/1412888913678183",
+    "topic": "Evaluating Testing Strategies for Configurable Software Systems",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 13/08/2021. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "phd-supervisions",
+    "name": "Mauricio Ronny de Almeida Souza",
+    "profileUrl": "http://lattes.cnpq.br/3947074895996550",
+    "topic": "A Framework for Gamification of Project-based Software Engineering Education",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 13/09/2019. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Mateus Morais Dutra",
+    "profileUrl": "http://lattes.cnpq.br/5474817124717051",
+    "topic": "Large Language Models for Microservices Bad Smell Detection",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 04/12/2026. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Gabriel Amaral Sousa",
+    "profileUrl": "http://lattes.cnpq.br/1876937513127851",
+    "topic": "Improving JavaScript Test Quality with Large Language Models: Lessons from Test Smell Refactoring",
+    "details": "State University of Feira de Santana (UEFS), Feira de Santana, Brazil. Viva: 11/08/2026. (co-supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Saymon da Silva Souza",
+    "profileUrl": "http://lattes.cnpq.br/2503691168216707",
+    "topic": "Automated Code Smell Detection with Large Language Models",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 03/11/2025. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Pedro Carneiro de Souza",
+    "profileUrl": "http://lattes.cnpq.br/7915054932849802",
+    "topic": "Empirical Evaluation of LLM Effectiveness in Refactoring Python Code",
+    "details": "State University of Feira de Santana (UEFS), Feira de Santana, Brazil. Viva: 19/08/2025. (co-supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Jefferson Geovane Moreira Lopes",
+    "profileUrl": "http://lattes.cnpq.br/4440473689290024",
+    "topic": "Investigating the Relationship between Developer Experience and Code Quality",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 14/03/2025. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Rodrigo Andre Ferreira Moreira",
+    "profileUrl": "http://lattes.cnpq.br/1206106455058920",
+    "topic": "Design Pattern Detection Tools: Which? How? Why?",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 24/03/2023. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Thiago Augusto Nicolini Silva",
+    "profileUrl": "http://lattes.cnpq.br/4939032983760238",
+    "topic": "Assessing the Usage of New JavaScript Features: A Survey and Mining Study",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 15/12/2022. (co-supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Romulo Silva do Nascimento",
+    "profileUrl": "http://lattes.cnpq.br/9027107452168330",
+    "topic": "Empirical Evaluation of API Deprecation in JavaScript",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 19/11/2021. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Daniel Vieira da Silva Cruz",
+    "profileUrl": "http://lattes.cnpq.br/0597204541074945",
+    "topic": "A Feedback Strategy for Bad Smell Detection with Machine Learning",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 09/09/2021. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Cleiton Silva Tavares",
+    "profileUrl": "http://lattes.cnpq.br/1929115389330037",
+    "topic": "Analyzing the Effects of Refactorings on Bad Smells",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 31/03/2021. (co-supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Amanda Damasceno Santana",
+    "profileUrl": "http://lattes.cnpq.br/7840979346810774",
+    "topic": "Bad Smell Agglomerations and their Impact on Software Modularity",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 30/10/2020. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Markos Viggiato de Almeida",
+    "profileUrl": "http://lattes.cnpq.br/4360014825726592",
+    "topic": "On the Investigation of Software Development and Evolution Practices",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 17/12/2018. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Joao Paulo de Freitas Diniz",
+    "profileUrl": "http://lattes.cnpq.br/0483932775039246",
+    "topic": "Fostering Mutation Testing with Variability-Aware Execution",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 01/10/2018. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Allan Victor Mori",
+    "profileUrl": "http://lattes.cnpq.br/7998960995948631",
+    "topic": "Design and Evaluation of a Method to Derive Domain Metric Thresholds",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 24/08/2018. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Thanis Fernandes Paiva",
+    "profileUrl": "http://lattes.cnpq.br/7678718685899874",
+    "topic": "On the Evaluation of Code Smells and Detection Tools",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 11/08/2017. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Eduardo Moreira Fernandes",
+    "profileUrl": "http://lattes.cnpq.br/5812866317561441",
+    "topic": "Anomaly Agglomerations as Sign of Product Line Instabilities",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 22/02/2017. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Guilherme Henrique de Assis",
+    "profileUrl": "http://lattes.cnpq.br/3816004844908052",
+    "topic": "Feature Oriented Programming in Groovy",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 14/12/2016. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Johnatan Alves de Oliveira",
+    "profileUrl": "http://lattes.cnpq.br/8326412898752830",
+    "topic": "A Method Based on Naming Similarity to Identify Reuse Opportunities",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 18/08/2016. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Alexandre Martins Paiva",
+    "profileUrl": "http://lattes.cnpq.br/4542460366857615",
+    "topic": "On the Detection of Code Clones with Sequence of Method Calls",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 11/05/2016. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Gustavo Andrade do Vale",
+    "profileUrl": "http://lattes.cnpq.br/7680327340827432",
+    "topic": "A Benchmark-based Method to Derive Metric Thresholds",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 22/02/2016. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Bruno dos Santos Azevedo Cardoso",
+    "profileUrl": "http://lattes.cnpq.br/9567328959756230",
+    "topic": "Co-Occurrence Analysis of Design Patterns and Bad Smells in Software Systems",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 13/11/2015. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Kattiana Fernandes Constantino",
+    "profileUrl": "http://lattes.cnpq.br/3081878651653793",
+    "topic": "Software Product Line Tools: Visualization of Experimental Data",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 10/09/2015. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Juliana Alves Pereira",
+    "profileUrl": "http://lattes.cnpq.br/3894389473532167",
+    "topic": "Search-Based Product Configuration in Software Product Lines",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 06/05/2014. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Carlos Alexandre Garcia de Souza",
+    "profileUrl": "http://lattes.cnpq.br/6904573684744007",
+    "topic": "An Empirical Study about the Use of Optional Typing in Software Systems",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 03/04/2014. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Ramon Simoes Abilio",
+    "profileUrl": "http://lattes.cnpq.br/7397366455746255",
+    "topic": "Detecting Code Smells in Software Product Lines",
+    "details": "Federal University of Lavras (UFLA), Lavras, Brazil. Viva: 25/02/2014. (co-supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Juliana Padilha",
+    "profileUrl": "http://lattes.cnpq.br/4726497576831784",
+    "topic": "Detecting Code Smells with Software Metrics",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 07/03/2013. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Alcemir Rodrigues Santos",
+    "profileUrl": "http://lattes.cnpq.br/5855202416879547",
+    "topic": "Test-based Software Product Line Extraction",
+    "details": "Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil. Viva: 01/03/2013. (supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Felipe Nunes Gaia",
+    "profileUrl": "http://lattes.cnpq.br/6859709829955408",
+    "topic": "A Quantitative Evaluation of Aspectual Feature Modules in Evolving Software Product Lines",
+    "details": "Federal University of Uberlandia (UFU), Uberlandia, Brazil. Viva: 22/02/2013. (co-supervisor)"
+  },
+  {
+    "status": "previous",
+    "category": "msc-supervisions",
+    "name": "Gabriel Coutinho Sousa Ferreira",
+    "profileUrl": "http://lattes.cnpq.br/7841119917403090",
+    "topic": "On the Use of Feature-Oriented Programming to Support Evolving Sotware Product Lines",
+    "details": "Federal University of Uberlandia (UFU), Uberlandia, Brazil. Viva: 28/08/2012. (co-supervisor)"
+  }
+]
