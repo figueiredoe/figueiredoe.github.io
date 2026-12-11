@@ -169,7 +169,7 @@
   },
   {
     "year": 2025,
-    "category": "portuguese",
+    "category": "conference-papers",
     "authors": "Yasmin Rosa, Pedro Garcia, Kattiana Constantino, and Eduardo Figueiredo.",
     "title": "Reflexões sobre o Uso de LLM no Ensino de Programação",
     "citation": ". In proceedings of the Brazilian Symposium on Computing Education (EduComp), Juiz de Fora, 2025."
@@ -292,7 +292,7 @@
   },
   {
     "year": 2024,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Kattiana Constantino, Raquel Prates, and Eduardo Figueiredo.",
     "title": "Interação Humano-Dados no Contexto de Recomendação para Desenvolvedores de Projetos de Software Open-Source do GitHub",
     "citation": ". In proceedings of the Brazilian Symposium on Human-Computer Interaction (IHC), WIDE workshop, Brasilia, 2024."
@@ -437,7 +437,7 @@
   },
   {
     "year": 2022,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Henrique Nunes, Lucas Vegi, Victor Cruz, and Eduardo Figueiredo.",
     "title": "Democracia em Xeque: Um Estudo Comparativo sobre Detecção de Code Smells",
     "citation": ". In proceedings of the 10th Workshop on Software Visualization, Evolution and Maintenance (VEM), Uberlandia, 2022."
@@ -858,7 +858,7 @@
   },
   {
     "year": 2018,
-    "category": "portuguese",
+    "category": "conference-papers",
     "authors": "Cleiton Tavares, Fischer Ferreira, and Eduardo Figueiredo.",
     "title": "Um Mapeamento Sistemático da Literatura sobre Ferramentas de Refatoração de Software",
     "citation": ". Anais do Simpósio Brasileiro de Sistemas de Informação (SBSI), Caxias do Sul, 2018."
@@ -1088,14 +1088,14 @@
   },
   {
     "year": 2016,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Marina Santos, Mauricio Souza, and Eduardo Figueiredo.",
     "title": "Padrões de Projeto em Java: Um Estudo Prático sobre a Utilização e Benefícios",
     "citation": ". In proceedings of the Workshop sobre Aspectos Sociais, Humanos e Econômicos de Software (WASHES), co-allocated with SBQS, Maceio, 2016."
   },
   {
     "year": 2016,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Markos Viggiatto, Johnatan Oliveira, and Eduardo Figueiredo.",
     "title": "Configuração de Produtos em Linha de Produtos de Software",
     "citation": ". In proceedings of the Simpósio Mineiro de Sistemas de Informação (SMSI), Belo Horizonte, 31 August-1 September 2016."
@@ -1172,21 +1172,21 @@
   },
   {
     "year": 2015,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Gustavo Vale, Hudson Borges, Eduardo Figueiredo, and Clarindo Padua.",
     "title": "Ferramentas de Medição de Software: Um Estudo Comparativo",
     "citation": ". In proceedings of the 12th Workshop on Experimental Software Engineering (ESELAW), Lima, Peru, 22-24 April 2015."
   },
   {
     "year": 2015,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Danilo Silva, Marco Tulio Valente, and Eduardo Figueiredo.",
     "title": "Um Estudo sobre Extração de Métodos para Reutilização de Código",
     "citation": ". In proceedings of the 12th Workshop on Experimental Software Engineering (ESELAW), Lima, Peru, 22-24 April 2015."
   },
   {
     "year": 2015,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Fischer Ferreira, Arndt von Staa, and Eduardo Figueiredo.",
     "title": "Uma Análise da Eficácia de Assertivas Executáveis como Indicadoras de Falhas em Software",
     "citation": ". In proceedings of the Workshop on Systematic and Automated Software Testing (SAST), co-allocated with CBSoft, Belo Horizonte, Brazil, 2015."
@@ -1294,28 +1294,28 @@
   },
   {
     "year": 2014,
-    "category": "portuguese",
+    "category": "conference-papers",
     "authors": "Mauricio Souza, Matheus Evangelista, and Eduardo Figueiredo.",
     "title": "Expectativas e Percepções sobre a Gerência de Configuração de Software: Um Survey",
     "citation": ". Anais do Simpósio Brasileiro de Qualidade de Software (SBQS), Blumenau, SC, 4-8 August 2014."
   },
   {
     "year": 2014,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Lucas Garcia, Ingridy Martins, Luiz Ferreira, and Eduardo Figueiredo.",
     "title": "Avaliação por Meio de Questionários de um Curso Online para Engenharia de Software",
     "citation": ". Anais do Fórum de Educação em Engenharia de Software (FEES), Maceio, AL, 27 September-3 October 2014."
   },
   {
     "year": 2014,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Johnatan Oliveira, Priscila Souza, and Eduardo Figueiredo.",
     "title": "Uma Avaliação de Ferramentas de Modelagem de Software",
     "citation": ". Anais do Simpósio Mineiro de Engenharia de Software (SMES), Belo Horizonte, MG, 2014."
   },
   {
     "year": 2014,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Bruno Rodrigues, Daniel Souza, and Eduardo Figueiredo.",
     "title": "Avaliando Acoplamento em Atividades de Manutenção",
     "citation": ". Anais do Simpósio Mineiro de Engenharia de Software (SMES), Belo Horizonte, MG, 2014."
@@ -1365,42 +1365,42 @@
   },
   {
     "year": 2013,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Juliana Alves Pereira, Lucas Garcia, and Eduardo Figueiredo.",
     "title": "Proposta e Avaliação de Educação Aberta para Engenharia de Software",
     "citation": ". Anais do Fórum de Educação em Engenharia de Software (FEES), co-allocated with SBES 2013, Brasilia, DF, 29 September-4 October 2013."
   },
   {
     "year": 2013,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Juliana Alves Pereira, Eduardo Figueiredo, and Thiago Noronha.",
     "title": "Modelo Computacional para Apoiar a Configuração de Produtos em Linha de Produtos de Software",
     "citation": ". Anais do Workshop de Engenharia de Software Baseada em Busca (WESB), co-allocated with CBSoft 2013, Brasilia, DF, 29 September 2013."
   },
   {
     "year": 2013,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Juliana Alves Pereira and Eduardo Figueiredo.",
     "title": "Configuração de Produtos em Linha de Produtos de Software",
     "citation": ". Anais do Workshop de Teses e Dissertações em Engenharia de Software (WTDSoft), co-allocated with CBSoft 2013, Brasilia, DF, 29 September-4 October 2013."
   },
   {
     "year": 2013,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Ramon Abilio, Eduardo Figueiredo, and Heitor Costa.",
     "title": "Critérios e Diretrizes para o Desenvolvimento de Linhas de Produtos de Software Manuteníveis",
     "citation": ". Anais do Workshop de Teses e Dissertações em Engenharia de Software (WTDSoft), co-allocated with CBSoft 2013, Brasilia, DF, 29 September-4 October 2013."
   },
   {
     "year": 2013,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Carlos Souza, Eduardo Figueiredo, and Marco Tulio Valente.",
     "title": "Tipar ou não tipar? Compreendendo quais Fatores Influenciam a Escolha por um Sistema de Tipos",
     "citation": ". Anais do Workshop Brasileiro de Visualização, Evolução e Manutenção de Software (VEM), co-allocated with CBSoft 2013, Brasilia, DF, 29 September 2013."
   },
   {
     "year": 2013,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Cleice Souza, Claudia Souza, Fernanda Alencar, Jaelson Castro, Paulo Cavalcanti, Monique Soares, Gabriela Guedes, and Eduardo Figueiredo.",
     "title": "Avaliação de Modelos i* com o Processo AIRDoc-i*",
     "citation": ". Anais do Workshop Brasileiro de Engenharia de Requisitos (ER@BR), co-allocated with RE 2013, Rio de Janeiro, 16 July 2013."
@@ -1444,56 +1444,56 @@
   },
   {
     "year": 2012,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Juliana Padilha and Eduardo Figueiredo.",
     "title": "Detectando Code Smells com Métricas de Interesse",
     "citation": ". Anais do Workshop de Teses e Dissertações em Engenharia de Software (WTDSoft), co-allocated with CBSoft 2012, Natal, RN, 23-28 September 2012."
   },
   {
     "year": 2012,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Alcemir Santos, Eduardo Figueiredo, and Pedro Neto.",
     "title": "Uso de Testes na Identificação de Características e Extração de Linha de Produtos de Software",
     "citation": ". Anais do Workshop de Teses e Dissertações em Engenharia de Software (WTDSoft), co-allocated with CBSoft 2012, Natal, RN, 23-28 September 2012."
   },
   {
     "year": 2012,
-    "category": "portuguese",
+    "category": "conference-papers",
     "authors": "Ramon Abilio, Pedro Teles, Heitor Costa, and Eduardo Figueiredo.",
     "title": "Uma Revisão Sistemática de Métricas Contemporâneas de Manutenibilidade de Sistemas",
     "citation": ". Anais do Simpósio Brasileiro de Componentes, Arquiteturas e Reutilização de Software (SBCARS), co-allocated with CBSoft 2012, Natal, RN, 23-28 September 2012."
   },
   {
     "year": 2012,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Thiago Reis, Eduardo Figueiredo, and Heitor Costa.",
     "title": "Ferramenta Interativa para Apoio ao Scrum e MPS.Br",
     "citation": ". Anais do VI Workshop em Desenvolvimento Rápido de Aplicações (WDRA), co-allocated with SBQS 2012, Fortaleza, CE, 15 June 2012."
   },
   {
     "year": 2012,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Juliana Pereira, Eduardo Figueiredo, and Heitor Costa.",
     "title": "Linha de Produtos de Software - Conceitos e Ferramentas",
     "citation": ". Anais da Escola Regional de Informática de Minas Gerais (ERI-MG), co-allocated with SMC 2012, Juiz de Fora, MG, 23-24 November 2012."
   },
   {
     "year": 2012,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Thiago Reis, Eduardo Figueiredo, and Heitor Costa.",
     "title": "ScrumMPS: Uma Ferramenta de Apoio ao Scrum e MPS.Br",
     "citation": ". Anais do Workshop Mineiro de Sistemas de Informação (WMSI), co-allocated with SMC 2012, Juiz de Fora, MG, 21-22 November 2012."
   },
   {
     "year": 2012,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Juliana Pereira and Eduardo Figueiredo.",
     "title": "Estudo Exploratório para Avaliação de uma Ferramenta de Gerência de Projetos",
     "citation": ". Anais do Workshop Mineiro de Sistemas de Informação (WMSI), co-allocated with SMC 2012, Juiz de Fora, MG, 21-22 November 2012."
   },
   {
     "year": 2012,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Thieres Nardy Dias, Eduardo Figueiredo, and Rodrigo Geraldo Ribeiro.",
     "title": "Resolvedores SAT para Verificação de Consistência em Modelos de Características",
     "citation": ". Anais do Workshop Mineiro de Sistemas de Informação (WMSI), co-allocated with SMC 2012, Juiz de Fora, MG, 21-22 November 2012."
@@ -1565,7 +1565,7 @@
   },
   {
     "year": 2011,
-    "category": "portuguese",
+    "category": "conference-papers",
     "authors": "Lucas Meirelles, Daniela Peixoto, Elizabeth Monsalve, Eduardo Figueiredo, Vera Werneck, Julio Leite, Rodolfo Resende, and Clarindo Padua.",
     "title": "Uso de Jogos para o Ensino de Engenharia de Software",
     "citation": ". Anais do VI Simpósio Brasileiro de Engenharia de Software (SBES), V Fórum de Educação em Engenharia de Software, Sao Paulo, SP, 28 September 2011."
@@ -1743,14 +1743,14 @@
   },
   {
     "year": 2007,
-    "category": "portuguese",
+    "category": "conference-papers",
     "authors": "Eduardo Figueiredo, Carlos Lucena, and Alessandro Garcia.",
     "title": "Uma Abordagem Quantitativa para Desenvolvimento de Software Orientado a Aspectos",
     "citation": ". Anais do VI Simpósio Brasileiro de Qualidade de Software (SBQS), pp. 501-515; third place in the Concurso de Teses e Dissertações em Qualidade de Software (CTD-QS), Master's category, Porto de Galinhas, PE, 25-29 June 2007."
   },
   {
     "year": 2007,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Eduardo Figueiredo, Cidiane Lobato, Klessis Dias, Julio Leite, and Carlos Lucena.",
     "title": "Um Jogo para o Ensino de Engenharia de Software Centrado na Perspectiva de Evolução",
     "citation": ". Anais do XV Workshop sobre Educação em Computação (WEI), pp. 37-46, co-allocated with the XXVII Congresso da SBC, Rio de Janeiro, 5 July 2007."
@@ -1857,7 +1857,7 @@
   },
   {
     "year": 2004,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Alessandro Garcia, Claudio Sant'Anna, Uira Kulesza, Cidiane Lobato, Eduardo Figueiredo, Carlos Lucena, and Arndt von Staa.",
     "title": "Aspectos @ PUC",
     "citation": ". I Workshop Brasileiro de Desenvolvimento de Software Orientado a Aspectos (WASP), co-allocated with SBES'04, Brasilia, 18 October 2004. Poster."
@@ -1871,7 +1871,7 @@
   },
   {
     "year": 2003,
-    "category": "portuguese",
+    "category": "workshop-papers",
     "authors": "Eduardo Figueiredo and Marcelo Maia.",
     "title": "Integração de uma Ferramenta de Refabricação de Software a um Ambiente de Desenvolvimento de Sistemas",
     "citation": ". Seminário de Iniciação Científica da UFOP (SICUFOP), Ouro Preto, 24-26 November 2003. Abstract."
