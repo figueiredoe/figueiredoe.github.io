@@ -91,6 +91,20 @@ img {
   transition: color 0.2s ease;
 }
 
+.nav-links .teaching-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.brazil-flag {
+  width: 12px;
+  height: 9px;
+  flex: 0 0 12px;
+  border-radius: 1px;
+  box-shadow: 0 0 0 0.5px rgba(17, 17, 17, 0.12);
+}
+
 .nav-links a:hover {
   color: var(--text);
 }
