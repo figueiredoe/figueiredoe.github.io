@@ -572,3 +572,15 @@ h3 {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+.publication-link {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.publication-link:hover,
+.publication-link:focus-visible {
+  text-decoration: underline;
+}
