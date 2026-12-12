@@ -47,6 +47,8 @@ function appendPublicationLinks(entry, publication) {
     const link = document.createElement('a');
     link.className = 'publication-link';
     link.href = url.trim();
+    link.target = '_blank';
+    link.rel = 'noreferrer';
     link.textContent = label;
     entry.append(link);
   });
