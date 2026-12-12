@@ -37,6 +37,25 @@ function appendText(parent, text) {
   parent.append(document.createTextNode(text));
 }
 
+function appendPublicationLinks(entry, publication) {
+  const links = [
+    { url: publication.preprint, label: 'Preprint' },
+    { url: publication.doi, label: 'DOI' },
+  ];
+
+  links.forEach(({ url, label }) => {
+    if (typeof url !== 'string' || !url.trim()) return;
+
+    appendText(entry, ' ');
+
+    const link = document.createElement('a');
+    link.className = 'publication-link';
+    link.href = url.trim();
+    link.textContent = `[${label}]`;
+    entry.append(link);
+  });
+}
+
 function createTypeIcon(category) {
   const type = publicationTypes[category];
   if (!type) throw new Error(`Unknown publication category: ${category}`);
@@ -85,6 +104,8 @@ function createPublicationEntry(publication) {
   } else {
     appendText(entry, citation);
   }
+
+  appendPublicationLinks(entry, publication);
 
   return entry;
 }
