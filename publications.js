@@ -11,10 +11,6 @@ const publicationTypes = {
     label: 'Workshop paper',
     icon: '<path d="m14 5 5 5M4 20l9-9M15 4l5 5-4 4-5-5zM3 21l4-1-3-3z"/>',
   },
-  portuguese: {
-    label: 'Publication in Portuguese',
-    icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>',
-  },
   books: {
     label: 'Book',
     icon: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 6v12M8 7h8M8 11h8"/>',
