@@ -674,6 +674,13 @@ h3 {
   white-space: nowrap;
 }
 
+.publication-pdf-icon {
+  display: inline-block;
+  width: 16px;
+  height: auto;
+  vertical-align: middle;
+}
+
 .publication-link:hover,
 .publication-link:focus-visible {
   text-decoration: underline;

@@ -35,11 +35,11 @@ function appendText(parent, text) {
 
 function appendPublicationLinks(entry, publication) {
   const links = [
-    { url: publication.preprint, label: 'Preprint' },
+    { url: publication.preprint, label: 'Preprint', icon: 'figures/pdf-small.png' },
     { url: publication.doi, label: 'DOI' },
   ];
 
-  links.forEach(({ url, label }) => {
+  links.forEach(({ url, label, icon }) => {
     if (typeof url !== 'string' || !url.trim()) return;
 
     appendText(entry, ' ');
@@ -49,7 +49,18 @@ function appendPublicationLinks(entry, publication) {
     link.href = url.trim();
     link.target = '_blank';
     link.rel = 'noreferrer';
-    link.textContent = label;
+    if (icon) {
+      const image = document.createElement('img');
+      image.className = 'publication-pdf-icon';
+      image.src = icon;
+      image.alt = '';
+      image.setAttribute('aria-hidden', 'true');
+      link.setAttribute('aria-label', `${label} PDF`);
+      link.title = `${label} PDF`;
+      link.append(image);
+    } else {
+      link.textContent = label;
+    }
     entry.append(link);
   });
 }
