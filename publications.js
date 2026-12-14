@@ -35,11 +35,11 @@ function appendText(parent, text) {
 
 function appendPublicationLinks(entry, publication) {
   const links = [
-    { url: publication.preprint, label: 'Preprint', icon: 'figures/pdf-small.png' },
-    { url: publication.doi, label: 'DOI' },
+    { url: publication.preprint, label: 'Preprint', icon: 'figures/pdf-small.png', accessibleLabel: 'Preprint PDF' },
+    { url: publication.doi, label: 'DOI', icon: 'figures/doi-small.png', accessibleLabel: 'DOI' },
   ];
 
-  links.forEach(({ url, label, icon }) => {
+  links.forEach(({ url, label, icon, accessibleLabel }) => {
     if (typeof url !== 'string' || !url.trim()) return;
 
     appendText(entry, ' ');
@@ -55,8 +55,8 @@ function appendPublicationLinks(entry, publication) {
       image.src = icon;
       image.alt = '';
       image.setAttribute('aria-hidden', 'true');
-      link.setAttribute('aria-label', `${label} PDF`);
-      link.title = `${label} PDF`;
+      link.setAttribute('aria-label', accessibleLabel);
+      link.title = accessibleLabel;
       link.append(image);
     } else {
       link.textContent = label;
