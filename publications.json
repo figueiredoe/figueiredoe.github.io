@@ -72,7 +72,7 @@
     "category": "conference-papers",
     "authors": "Joao Luiz Cerqueira, Mateus Dutra, Eduardo Figueiredo, and Gustavo Vale.",
     "title": "How Reliable Are LLM Evaluations of Microservice Architecture Diagrams",
-    "citation": "? In proceedings of the 20th Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS), Sao Paulo, 2026. Best paper.",
+    "citation": "? In proceedings of the 20th Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS), Sao Paulo, 2026.",
     "preprint": "publications/sbcars2026preprint.pdf",
     "doi": ""
   },
@@ -330,7 +330,7 @@
     "category": "conference-papers",
     "authors": "Daniel Cruz, Amanda Santana, and Eduardo Figueiredo.",
     "title": "An Exploratory Evaluation of Continuous Feedback to Enhance Machine Learning Code Smell Detection",
-    "citation": ". In proceedings of the Ibero-American Conference on Software Engineering (CIbSE), Curitiba, 2024. Best paper.",
+    "citation": ". In proceedings of the Ibero-American Conference on Software Engineering (CIbSE), Curitiba, 2024.",
     "preprint": "publications/cibse2024cruz.pdf",
     "doi": ""
   },
@@ -533,7 +533,7 @@
     "category": "conference-papers",
     "authors": "Johnatan Oliveira, Matheus Flauzino, Mauricio Souza, Rafael Durelli, and Eduardo Figueiredo.",
     "title": "Can Source Code Analysis Indicate Programming Skills? A Survey with Developers",
-    "citation": ". In proceedings of the 15th International Conference on the Quality of Information and Communications Technology (QUATIC), Talavera de la Reina, Spain, 2022. Best paper.",
+    "citation": ". In proceedings of the 15th International Conference on the Quality of Information and Communications Technology (QUATIC), Talavera de la Reina, Spain, 2022.",
     "preprint": "",
     "doi": ""
   },
@@ -618,7 +618,7 @@
     "category": "conference-papers",
     "authors": "Amanda Santana, Daniel Cruz, and Eduardo Figueiredo.",
     "title": "An Exploratory Study on the Identification and Evaluation of Bad Smell Agglomerations",
-    "citation": ". In proceedings of the 36th Symposium on Applied Computing (ACM SAC), Gwangju, South Korea, 2021. Best paper.",
+    "citation": ". In proceedings of the 36th Symposium on Applied Computing (ACM SAC), Gwangju, South Korea, 2021.",
     "preprint": "",
     "doi": ""
   },
@@ -2022,7 +2022,7 @@
     "category": "conference-papers",
     "authors": "Glauco Carneiro, Marcos Silva, Leandra Mara, Eduardo Figueiredo, Claudio Sant'Anna, Alessandro Garcia, and Manoel Mendonca.",
     "title": "Identifying Code Smells with Multiple Concern Views",
-    "citation": ". In proceedings of the 24th Brazilian Symposium on Software Engineering (SBES), Salvador, 27 September-1 October 2010. Best paper.",
+    "citation": ". In proceedings of the 24th Brazilian Symposium on Software Engineering (SBES), Salvador, 27 September-1 October 2010.",
     "preprint": "",
     "doi": ""
   },
