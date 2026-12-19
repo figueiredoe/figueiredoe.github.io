@@ -269,7 +269,7 @@
     "title": "Unraveling the Impact of Code Smell Agglomerations on Code Stability",
     "citation": ". In proceedings of the 40th IEEE International Conference on Software Maintenance and Evolution (ICSME), Flagstaff, 2024.",
     "preprint": "publications/icsme2024preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1109/ICSME58944.2024.00049"
   },
   {
     "year": 2024,
@@ -278,7 +278,7 @@
     "title": "Tuning Code Smell Prediction Models: A Replication Study",
     "citation": ". In proceedings of the 32nd International Conference on Program Comprehension (ICPC), Replications and Negative Results (RENE) Track, Lisbon, 2024.",
     "preprint": "publications/icpc2024preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1145/3643916.3644436"
   },
   {
     "year": 2024,
@@ -296,7 +296,7 @@
     "title": "Resource Interaction Failures in Mobile Applications: A Challenge for Software Product Line Testing Community",
     "citation": ". In proceedings of the 28th International Systems and Software Product Line Conference (SPLC), Challenge Track, Luxembourg, 2024.",
     "preprint": "publications/splc2024preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1145/3646548.3676537"
   },
   {
     "year": 2024,
@@ -305,7 +305,7 @@
     "title": "RIFDiscoverer: A Tool for Finding Resource Interaction Failures",
     "citation": ". In proceedings of the 28th International Systems and Software Product Line Conference (SPLC), Demonstrations and Tools Track, Luxembourg, 2024.",
     "preprint": "publications/splc2024tool.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1145/3646548.3676603"
   },
   {
     "year": 2024,
@@ -314,7 +314,7 @@
     "title": "A Preliminary Interview Study on Developers' Perceptions of Code Smell Detection in Industry",
     "citation": ". In proceedings of the 17th International Conference on the Quality of Information and Communications Technology (QUATIC), Pisa, 2024.",
     "preprint": "publications/quatic2024preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1007/978-3-031-70245-7_24"
   },
   {
     "year": 2024,
@@ -323,7 +323,7 @@
     "title": "Evaluating the Impact of Developer Experience on Code Quality: A Systematic Literature Review",
     "citation": ". In proceedings of the Ibero-American Conference on Software Engineering (CIbSE), Curitiba, 2024.",
     "preprint": "publications/cibse2024lopes.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/cibse.2024.28446"
   },
   {
     "year": 2024,
@@ -332,7 +332,7 @@
     "title": "An Exploratory Evaluation of Continuous Feedback to Enhance Machine Learning Code Smell Detection",
     "citation": ". In proceedings of the Ibero-American Conference on Software Engineering (CIbSE), Curitiba, 2024.",
     "preprint": "publications/cibse2024cruz.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/cibse.2024.28440"
   },
   {
     "year": 2024,
@@ -350,7 +350,7 @@
     "title": "Current DevOps Teaching Techniques: A Systematic Literature Review",
     "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Education Track, Curitiba, 2024.",
     "preprint": "publications/sbes2024preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/sbes.2024.3503"
   },
   {
     "year": 2024,
@@ -359,7 +359,7 @@
     "title": "Performance Evaluation of Back-End Frameworks: A Comparative Study",
     "citation": ". In proceedings of the Brazilian Symposium on Information Systems (SBSI), Juiz de Fora, 2024.",
     "preprint": "publications/sbsi2024preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1145/3658271.3658314"
   },
   {
     "year": 2024,
