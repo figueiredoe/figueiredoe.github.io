@@ -425,7 +425,7 @@
     "title": "Do Mutations of Strongly Subsuming Second-Order Mutants Really Mask Each Other",
     "citation": "? In proceedings of the 34th IEEE International Symposium on Software Reliability Engineering (ISSRE), Florence, 2023.",
     "preprint": "publications/issre2023preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1109/ISSRE59848.2023.00079"
   },
   {
     "year": 2023,
@@ -434,7 +434,7 @@
     "title": "Behind Developer Contributions on Conflicting Merge Scenarios",
     "citation": ". In proceedings of the 23rd IEEE International Working Conference on Source Code Analysis and Manipulation (SCAM), Bogota, 2023.",
     "preprint": "publications/scam2023preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1109/SCAM59687.2023.00014"
   },
   {
     "year": 2023,
@@ -443,7 +443,7 @@
     "title": "Applying Spectrum-Based Fault Localization to Android Applications",
     "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Campo Grande, 2023.",
     "preprint": "publications/sbes2023preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1145/3613372.3613397"
   },
   {
     "year": 2023,
@@ -461,7 +461,7 @@
     "title": "Finding Collaborations based on Co-Changed Files",
     "citation": ". In proceedings of the Master and PhD Contest on Collaborative Systems (CTDSC), co-allocated with SBSC, Rio de Janeiro, 2023.",
     "preprint": "publications/ctdsc2023preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/sbsc_estendido.2023.229735"
   },
   {
     "year": 2022,
