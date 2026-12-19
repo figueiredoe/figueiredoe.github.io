@@ -148,7 +148,7 @@
     "title": "Evaluating the Effectiveness of LLMs in Fixing Maintainability Issues in Real-World Projects",
     "citation": ". In proceedings of the 32nd IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Montreal, 2025.",
     "preprint": "publications/saner2025preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1109/SANER64311.2025.00069"
   },
   {
     "year": 2025,
@@ -157,7 +157,7 @@
     "title": "Aged to Perfection? Analyzing the Impact of Years of Experience on Code Quality",
     "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Recife, 2025.",
     "preprint": "publications/sbes2025preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/sbes.2025.9688"
   },
   {
     "year": 2025,
@@ -166,7 +166,7 @@
     "title": "A Long-Term Study of the Pandemic Impact on Education: A Software Engineering Case",
     "citation": ". In proceedings of the 17th International Conference on Computer Supported Education (CSEDU), Porto, 2025.",
     "preprint": "publications/csedu2025preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5220/0013295200003932"
   },
   {
     "year": 2025,
@@ -175,7 +175,7 @@
     "title": "ImprovMLCQ: A Feature-Enriched Dataset for Advancing Code Smell Detection",
     "citation": ". In proceedings of the 19th Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS), Recife, 2025.",
     "preprint": "publications/sbcars2025preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/sbcars.2025.13594"
   },
   {
     "year": 2025,
@@ -184,7 +184,7 @@
     "title": "MaRV: A Manually Validated Refactoring Dataset",
     "citation": ". In proceedings of the 2nd ACM International Conference on AI Foundation Models and Software Engineering (FORGE), Data and Benchmarking Track, Ottawa, 2025.",
     "preprint": "publications/forge2025preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1109/Forge66646.2025.00023"
   },
   {
     "year": 2025,
@@ -193,7 +193,7 @@
     "title": "Improving JavaScript Test Quality with Large Language Models: Lessons from Test Smell Refactoring",
     "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Insightful Ideas and Emerging Results Track, Recife, 2025.",
     "preprint": "publications/sbes2025iier.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/sbes.2025.11568"
   },
   {
     "year": 2025,
@@ -202,7 +202,7 @@
     "title": "Bad Smell Detection using Google Gemini",
     "citation": ". In proceedings of the 8th IEEE International Workshop on Advances in Artificial Intelligence and Machine Learning (AIML), co-allocated with COMPSAC, Toronto, 2025.",
     "preprint": "publications/aiml2025preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1109/COMPSAC65507.2025.00221"
   },
   {
     "year": 2025,
@@ -220,7 +220,7 @@
     "title": "Reflexões sobre o Uso de LLM no Ensino de Programação",
     "citation": ". In proceedings of the Brazilian Symposium on Computing Education (EduComp), Juiz de Fora, 2025.",
     "preprint": "",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/educomp.2025.5366"
   },
   {
     "year": 2024,
