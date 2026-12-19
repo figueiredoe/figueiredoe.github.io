@@ -65,7 +65,7 @@
     "title": "A Multi-Approach Evaluation of Python Code Smell Detection Using Heuristics, Learning Models, and Language Models",
     "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Sao Paulo, 2026.",
     "preprint": "publications/sbes2026preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/sbes.2026.26175"
   },
   {
     "year": 2026,
@@ -92,7 +92,7 @@
     "title": "A Large Language Model as a Support Tool for User Story Creation with Use Cases: An Empirical Study",
     "citation": ". In proceedings of the Brazilian Symposium on Software Engineering (SBES), Education Track, Sao Paulo, 2026.",
     "preprint": "publications/sbes2026education.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/sbes.2026.26629"
   },
   {
     "year": 2026,
