@@ -129,7 +129,7 @@
     "citation": ". Journal of Software: Evolution and Process (JSEP), 2025.",
     "italicVenue": "Journal of Software: Evolution and Process (JSEP)",
     "preprint": "publications/jsep2025preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.1002/smr.70022"
   },
   {
     "year": 2025,
@@ -139,7 +139,7 @@
     "citation": ". Journal of Software Engineering Research and Development (JSERD), 2025.",
     "italicVenue": "Journal of Software Engineering Research and Development (JSERD)",
     "preprint": "publications/jserd2025preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/jserd.2025.5224"
   },
   {
     "year": 2025,
@@ -260,7 +260,7 @@
     "citation": ". Journal on Interactive Systems (JIS), 2024.",
     "italicVenue": "Journal on Interactive Systems (JIS)",
     "preprint": "publications/jis2024preprint.pdf",
-    "doi": ""
+    "doi": "https://doi.org/10.5753/jis.2024.3728"
   },
   {
     "year": 2024,
@@ -693,7 +693,7 @@
     "citation": ". Automated Software Engineering - An International Journal (ASEJ), 2020.",
     "italicVenue": "Automated Software Engineering - An International Journal (ASEJ)",
     "preprint": "",
-    "doi": ""
+    "doi": "https://doi.org/10.1007/s10515-020-00277-4"
   },
   {
     "year": 2020,
